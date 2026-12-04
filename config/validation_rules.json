@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "semantic_conflicts": [
+    ["daylight", "midnight"],
+    ["sunny", "heavy rain"],
+    ["indoor", "underwater"],
+    ["winter clothing", "summer clothing"]
+  ],
+  "unique_slots": ["hair", "hair_color", "eyes", "scene", "structured_pose", "composition", "camera"],
+  "protected_sources": ["locked", "user_locked", "character_locked"],
+  "source_priority": ["random", "ai_generated", "preset", "user_specified", "character_locked", "locked"]
+}

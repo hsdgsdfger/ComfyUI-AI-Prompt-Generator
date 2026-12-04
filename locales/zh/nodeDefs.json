@@ -1,0 +1,35 @@
+{
+  "PromptGenerator": {
+    "display_name": "提示词生成器",
+    "description": "本地离线批量规划并生成中英文正负面提示词，可选 AI 增强。",
+    "inputs": {
+      "target_model": {"name": "目标模型", "tooltip": "选择独立的外部 Adapter 配置。"},
+      "batch_size": {"name": "批次数量", "tooltip": "一次整体规划的条目数量，支持 1～2000。"},
+      "seed_mode": {"name": "Seed 模式", "tooltip": "固定模式可复现，随机模式每次重新执行。"},
+      "master_seed": {"name": "主 Seed", "tooltip": "派生每条提示词独立 Seed。"},
+      "content_level": {"name": "内容等级上限", "tooltip": "最终组合仍会重新判级。"},
+      "custom_description": {"name": "自定义描述", "tooltip": "离线模式保留原文并明确标记未翻译。"},
+      "draft_revision": {"name": "草稿恢复修订", "tooltip": "0 表示新规划；非 0 显式恢复当前实例最新草稿批次。"},
+      "instance_uuid": {"name": "节点实例 UUID", "tooltip": "隔离同名或同 ID 节点实例的编辑草稿。"}
+    },
+    "outputs": {
+      "0": {"name": "正面英文"}, "1": {"name": "正面中文"}, "2": {"name": "负面英文"}, "3": {"name": "负面中文"},
+      "4": {"name": "结构化提示词"}, "5": {"name": "真实生成计划"}, "6": {"name": "逐条状态"}, "7": {"name": "Seed 信息"}
+    }
+  },
+  "PromptOutput": {"display_name": "提示词输出", "description": "将结构化批次拆分为文本和计划输出。"},
+  "PromptBatchItem": {"display_name": "批次条目提取", "description": "按索引提取单条结构化提示词及双语文本。"},
+  "CharacterProfile": {"display_name": "角色模板", "description": "读取身份锁定、可变特征、年龄和 LoRA 参考配置。"},
+  "PromptPreset": {"display_name": "普通提示词预设", "description": "读取场景、服装、风格和角色引用预设。"},
+  "VocabularyLoader": {"display_name": "词库加载", "description": "读取启用且审核通过的本地词库。"},
+  "ModelAdapter": {"display_name": "模型格式适配", "description": "应用外部模型格式、权重与长度规则。"},
+  "SceneContext": {"display_name": "场景上下文", "description": "按兼容动作、天气和道具选择场景。"},
+  "PoseRandomizer": {"display_name": "姿势生成", "description": "从结构化姿势库生成单个姿势与签名。"},
+  "PoseDiversityPlanner": {"display_name": "姿势多样性规划", "description": "整批规划场景、姿势、镜头与相似度降权。"},
+  "PromptEditor": {"display_name": "提示词编辑器", "description": "显式恢复当前节点实例的持久化编辑草稿。"},
+  "PromptValidator": {"display_name": "提示词校验与压缩", "description": "执行结构、冲突、锁定和等级校验，支持压缩 Diff 恢复。"},
+  "AIPromptAssistant": {"display_name": "可选 AI 助手", "description": "调用 OpenAI-compatible 服务并校验锁定差异，失败回退。"},
+  "AttachPromptMetadata": {"display_name": "附加提示词元数据", "description": "无损透传图像并输出严格对齐、白名单脱敏的元数据载荷。"},
+  "StatusMonitor": {"display_name": "真实状态监控", "description": "读取真实运行状态；未连接时明确返回未连接。"},
+  "Logger": {"display_name": "运行日志", "description": "记录结构化运行事件，不阻断主生成流程。"}
+}

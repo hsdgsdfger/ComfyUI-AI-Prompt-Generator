@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prompt_data.schema.json",
+  "title": "Prompt Generator prompt_data",
+  "type": "object",
+  "required": ["schema_version", "generation_id", "batch_id", "item_id", "item_index", "workflow_id", "node_id", "target_model", "characters", "positive_prompt_en", "positive_prompt_zh", "negative_prompt_en", "negative_prompt_zh", "seed"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "generation_id": {"type": "string", "minLength": 1},
+    "batch_id": {"type": "string", "minLength": 1},
+    "item_id": {"type": "string", "minLength": 1},
+    "workflow_id": {"type": "string", "minLength": 1},
+    "node_id": {"type": "string", "minLength": 1},
+    "instance_uuid": {"type": "string"},
+    "item_index": {"type": "integer", "minimum": 0},
+    "seed": {"type": "integer"},
+    "target_model": {"enum": ["Anima", "Krea 2", "MOSS-Image"]},
+    "content_level": {"enum": ["L0", "L1", "L2", "L3"]},
+    "characters": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "positive_prompt_en": {"type": "string"},
+    "positive_prompt_zh": {"type": "string"},
+    "negative_prompt_en": {"type": "string"},
+    "negative_prompt_zh": {"type": "string"}
+  }
+}

@@ -1,0 +1,61 @@
+rainy_cafe_window|rainy cafe window|雨天窗边咖啡馆|indoor|light rain;heavy rain;drizzle;overcast sky||tops;bottoms;dresses;outerwear|sitting;leaning;standing|indoor|underwater|allow_creative_contrast|furniture;props
+sunny_library_corner|sunny library corner|阳光图书馆角落|indoor|clear sky;cloudy sky|heavy rain;blizzard|tops;bottoms;dresses;one_piece|sitting;standing;leaning|books|underwater|allow_creative_contrast|furniture;props
+quiet_home_study|quiet home study|安静家庭书房|indoor||thunderstorm;blizzard|tops;bottoms;one_piece;sleepwear|sitting;standing|desk|underwater|allow_creative_contrast|furniture;props
+modern_kitchen|modern kitchen|现代厨房|indoor|||tops;bottoms;one_piece|standing;leaning|kitchen|underwater||furniture;props
+greenhouse_interior|greenhouse interior|温室内部|indoor|clear sky;light rain;cloudy sky|blizzard|tops;bottoms;dresses|standing;walking;leaning|plants|underwater|allow_creative_contrast|nature;furniture
+art_studio|art studio|艺术画室|indoor|||tops;bottoms;one_piece|sitting;standing;leaning|easel|underwater|allow_creative_contrast|furniture;props
+music_room|music room|音乐练习室|indoor|||tops;bottoms;dresses;one_piece|sitting;standing|instrument|underwater||furniture;props
+cozy_bedroom|cozy bedroom|舒适卧室|indoor|||tops;bottoms;sleepwear|sitting;leaning;reclining|bed|underwater||furniture;props
+traditional_tea_room|traditional tea room|传统茶室|indoor|||tops;bottoms;dresses;outerwear|sitting;kneeling;standing|tatami|underwater|allow_creative_contrast|furniture;props
+indoor_pool|indoor swimming pool|室内泳池|indoor|||swimwear;activewear|standing;walking;swimming|pool|underwater|allow_creative_contrast|architecture;props
+museum_gallery|museum gallery|博物馆展厅|indoor|||tops;bottoms;dresses;one_piece|standing;walking|artwork|underwater||furniture;architecture
+grand_staircase|grand staircase|宏伟楼梯厅|indoor|||tops;bottoms;dresses;one_piece|standing;walking;stairs|stairs|underwater|allow_creative_contrast|architecture;furniture
+rooftop_greenhouse|rooftop greenhouse|屋顶温室|urban|clear sky;cloudy sky;light rain|heavy rain;blizzard;thunderstorm|tops;bottoms;dresses;outerwear|standing;walking;leaning|plants|underwater|allow_creative_contrast|nature;urban
+workshop_interior|workshop interior|手工工作间|indoor|||tops;bottoms;one_piece|standing;sitting;leaning|workbench|underwater||furniture;props
+observatory_dome|observatory dome|天文台圆顶|indoor|clear sky;star filled sky|heavy rain;thunderstorm|tops;bottoms;outerwear|standing;sitting;leaning|telescope|underwater|allow_creative_contrast|architecture;props
+forest_clearing|sunlit forest clearing|阳光林间空地|nature|clear sky;cloudy sky;light rain|heavy rain;blizzard|tops;bottoms;dresses;outerwear|standing;walking;sitting|trees|underwater|allow_creative_contrast|nature
+bamboo_path|bamboo forest path|竹林小径|nature|clear sky;light rain;drizzle;morning mist|heavy snow;blizzard|tops;bottoms;dresses;outerwear|walking;standing;leaning|bamboo|underwater|allow_creative_contrast|nature
+cherry_blossom_grove|cherry blossom grove|樱花林|seasonal|clear sky;cloudy sky;light rain;gentle breeze|heavy rain;blizzard|tops;bottoms;dresses;outerwear|walking;standing;sitting|spring|underwater|allow_creative_contrast|nature
+autumn_maple_path|autumn maple path|秋日枫林道|seasonal|clear sky;cloudy sky;light rain;autumn leaves|blizzard|tops;bottoms;dresses;outerwear|walking;standing;sitting|autumn|underwater|allow_creative_contrast|nature
+snowy_pine_forest|snowy pine forest|积雪松林|seasonal|light snow;heavy snow;clear sky|light rain;heavy rain;heat haze|outerwear;tops;bottoms;footwear|walking;standing;sitting|winter|underwater|allow_creative_contrast|nature
+misty_lake_pier|misty lake pier|薄雾湖边栈桥|nature|morning mist;dense fog;light rain;overcast sky|thunderstorm;blizzard|tops;bottoms;dresses;outerwear|standing;walking;sitting|lake|underwater|allow_creative_contrast|nature
+waterfall_trail|waterfall trail|瀑布步道|nature|clear sky;light rain;cloudy sky|blizzard|tops;bottoms;outerwear;activewear|walking;standing;climbing|waterfall|underwater||nature
+mountain_overlook|mountain overlook|山顶观景台|nature|clear sky;cloudy sky;strong wind;low clouds|thunderstorm;blizzard|tops;bottoms;outerwear;activewear|standing;walking;leaning|mountain|underwater|allow_creative_contrast|nature
+flower_meadow|wildflower meadow|野花草甸|nature|clear sky;cloudy sky;gentle breeze|heavy rain;blizzard|tops;bottoms;dresses|standing;walking;sitting;dancing|flowers|underwater|allow_creative_contrast|nature
+lavender_field|lavender field|薰衣草田|nature|clear sky;cloudy sky;golden hour lighting|heavy rain;blizzard|tops;bottoms;dresses|walking;standing;sitting|flowers|underwater|allow_creative_contrast|nature
+sunflower_field|sunflower field|向日葵田|nature|clear sky;cloudy sky|heavy rain;blizzard|tops;bottoms;dresses|walking;standing|flowers|underwater|allow_creative_contrast|nature
+rocky_beach|rocky beach|礁石海岸|nature|clear sky;cloudy sky;strong wind;light rain|thunderstorm;blizzard|tops;bottoms;dresses;outerwear|standing;walking;sitting|sea|underwater|allow_creative_contrast|nature
+sandy_beach|sandy beach|沙滩|nature|clear sky;cloudy sky;gentle breeze|thunderstorm;blizzard;heavy snow|swimwear;activewear;tops;bottoms;dresses|standing;walking;sitting;dancing|sea|underwater|allow_creative_contrast|nature;props
+desert_dunes|desert dunes|沙漠沙丘|nature|clear sky;heat haze;strong wind;sandstorm|heavy rain;blizzard|tops;bottoms;outerwear|walking;standing;sitting|desert|underwater|allow_creative_contrast|nature
+lotus_pond|lotus pond|荷塘|nature|clear sky;light rain;morning mist|blizzard;heavy snow|tops;bottoms;dresses|standing;sitting;leaning|pond|underwater|allow_creative_contrast|nature
+mossy_cave_entrance|mossy cave entrance|覆苔洞穴入口|nature|overcast sky;light rain;morning mist|blizzard|tops;bottoms;outerwear;activewear|standing;walking;crouching|cave|underwater|allow_creative_contrast|nature
+city_crosswalk|city crosswalk|城市人行横道|urban|clear sky;cloudy sky;light rain|blizzard|tops;bottoms;dresses;outerwear|walking;standing|city|underwater|allow_creative_contrast|urban
+neon_alley|neon alley|霓虹小巷|urban|light rain;heavy rain;overcast sky;wet ground|blizzard|tops;bottoms;dresses;outerwear|walking;standing;leaning|night|underwater|allow_creative_contrast|urban
+old_town_street|old town street|古镇街道|urban|clear sky;cloudy sky;light rain|blizzard|tops;bottoms;dresses;outerwear|walking;standing;sitting|old town|underwater|allow_creative_contrast|urban
+subway_platform|subway platform|地铁站台|urban|||tops;bottoms;one_piece;outerwear|standing;walking;leaning|station|underwater||urban
+train_window|train window seat|列车窗边座位|urban|||tops;bottoms;dresses;outerwear|sitting;leaning|train|underwater|allow_creative_contrast|urban;furniture
+rooftop_at_dusk|rooftop at dusk|黄昏屋顶|urban|clear sky;cloudy sky;golden hour lighting;blue hour lighting|thunderstorm;blizzard|tops;bottoms;dresses;outerwear|standing;sitting;leaning|rooftop|underwater|allow_creative_contrast|urban
+city_bridge|city bridge|城市桥梁|urban|clear sky;cloudy sky;light rain;strong wind|thunderstorm;blizzard|tops;bottoms;dresses;outerwear|walking;standing;leaning|bridge|underwater|allow_creative_contrast|urban
+weekend_market|weekend market|周末集市|urban|clear sky;cloudy sky;light rain|blizzard|tops;bottoms;dresses;outerwear|walking;standing;leaning|market|underwater|allow_creative_contrast|urban;props
+bookstore_cafe|bookstore cafe|书店咖啡区|urban|||tops;bottoms;dresses;one_piece|sitting;standing;leaning|books|underwater|allow_creative_contrast|urban;furniture;props
+night_bus_stop|night bus stop|夜晚公交站|urban|clear sky;cloudy sky;light rain|blizzard;thunderstorm|tops;bottoms;outerwear|standing;sitting;leaning|night|underwater|allow_creative_contrast|urban
+canal_promenade|canal promenade|运河步道|urban|clear sky;cloudy sky;light rain;morning mist|blizzard;thunderstorm|tops;bottoms;dresses;outerwear|walking;standing;sitting|canal|underwater|allow_creative_contrast|urban
+modern_art_museum|modern art museum|现代美术馆|urban|||tops;bottoms;dresses;one_piece|standing;walking;sitting|artwork|underwater||urban;architecture
+university_corridor|university corridor|大学走廊|urban|||tops;bottoms;one_piece|walking;standing;leaning|campus|underwater|allow_creative_contrast|urban;architecture
+record_store|record store|唱片店|urban|||tops;bottoms;dresses|standing;leaning|music|underwater|allow_creative_contrast|urban;furniture;props
+botanical_city_park|botanical city park|城市植物园|urban|clear sky;cloudy sky;light rain|blizzard|tops;bottoms;dresses;outerwear|walking;standing;sitting|plants|underwater|allow_creative_contrast|urban;nature
+floating_island|floating sky island|浮空岛|fantasy|clear sky;cloudy sky;strong wind;low clouds|blizzard|tops;bottoms;dresses;outerwear|standing;walking;balancing|fantasy|underwater|allow_creative_contrast|fantasy;nature
+crystal_cavern|crystal cavern|水晶洞窟|fantasy|||tops;bottoms;dresses;outerwear|standing;walking;crouching|crystal|underwater|allow_creative_contrast|fantasy
+ancient_rune_library|ancient rune library|古代符文图书馆|fantasy|||tops;bottoms;dresses;outerwear|standing;sitting;walking|runes|underwater|allow_creative_contrast|fantasy;furniture;props
+glowing_mushroom_forest|glowing mushroom forest|发光蘑菇森林|fantasy|morning mist;dense fog;light rain|blizzard|tops;bottoms;dresses;outerwear|walking;standing;crouching|mushrooms|underwater|allow_creative_contrast|fantasy;nature
+castle_tower|castle tower|城堡塔楼|fantasy|clear sky;cloudy sky;strong wind|thunderstorm|tops;bottoms;dresses;outerwear|standing;walking;leaning|castle|underwater|allow_creative_contrast|fantasy;architecture
+alchemy_workshop|alchemy workshop|炼金工坊|fantasy|||tops;bottoms;one_piece;outerwear|standing;sitting;leaning|alchemy|underwater|allow_creative_contrast|fantasy;furniture;props
+airship_deck|airship deck|飞艇甲板|fantasy|clear sky;cloudy sky;strong wind;low clouds|thunderstorm;blizzard|tops;bottoms;outerwear|standing;walking;balancing|airship|underwater|allow_creative_contrast|fantasy;architecture
+underwater_ruin|underwater ruin|水下遗迹|fantasy|||activewear;swimwear|swimming;floating|underwater|dry_land||fantasy;architecture
+ice_palace|ice palace|冰晶宫殿|fantasy|light snow;clear sky|heat haze;heavy rain|tops;bottoms;dresses;outerwear|standing;walking;dancing|ice|underwater|allow_creative_contrast|fantasy;architecture
+cloud_staircase|cloud staircase|云端阶梯|fantasy|clear sky;cloudy sky;low clouds|blizzard|tops;bottoms;dresses|standing;walking;stairs;balancing|clouds|underwater|allow_creative_contrast|fantasy;architecture
+winter_holiday_market|winter holiday market|冬季节日集市|seasonal|light snow;clear sky;cloudy sky|heat haze;heavy rain|tops;bottoms;outerwear|walking;standing;leaning|winter|underwater|allow_creative_contrast|urban;props
+spring_picnic_lawn|spring picnic lawn|春日野餐草坪|seasonal|clear sky;cloudy sky;gentle breeze|heavy rain;blizzard|tops;bottoms;dresses|sitting;standing;walking|spring|underwater|allow_creative_contrast|nature;props
+summer_fireworks_riverbank|summer fireworks riverbank|夏日烟花河岸|seasonal|clear sky;cloudy sky|heavy rain;thunderstorm|tops;bottoms;dresses;outerwear|standing;sitting;walking|summer|underwater|allow_creative_contrast|nature;urban
+autumn_harvest_barn|autumn harvest barn|秋日丰收谷仓|seasonal|clear sky;cloudy sky|blizzard|tops;bottoms;one_piece;outerwear|standing;sitting;leaning|autumn|underwater|allow_creative_contrast|nature;furniture;props
+new_year_old_town|new year old town|新年古镇|seasonal|clear sky;light snow;cloudy sky|heat haze|tops;bottoms;dresses;outerwear|walking;standing|festival|underwater|allow_creative_contrast|urban;props

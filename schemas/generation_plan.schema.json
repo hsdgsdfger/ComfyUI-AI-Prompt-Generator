@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prompt Generator generation_plan",
+  "type": "object",
+  "required": ["schema_version", "generation_id", "batch_id", "planned_count", "items"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "generation_id": {"type": "string"},
+    "batch_id": {"type": "string"},
+    "planned_count": {"type": "integer", "minimum": 1},
+    "items": {"type": "array", "minItems": 1}
+  }
+}

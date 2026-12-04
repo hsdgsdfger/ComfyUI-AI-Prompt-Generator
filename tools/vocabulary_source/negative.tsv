@@ -1,0 +1,82 @@
+low quality|低质量|base_negative
+worst quality|最差质量|base_negative
+low resolution|低分辨率|base_negative
+blurry|模糊|base_negative
+out of focus|失焦|base_negative
+jpeg artifacts|JPEG 压缩伪影|base_negative
+compression artifacts|压缩伪影|base_negative
+pixelated|像素化|base_negative
+noisy image|图像噪点|base_negative
+oversaturated|过度饱和|base_negative
+undersaturated|饱和度不足|base_negative
+overexposed|过度曝光|base_negative
+underexposed|曝光不足|base_negative
+clipped highlights|高光裁切|base_negative
+muddy colors|浑浊色彩|base_negative
+color banding|色彩断层|base_negative
+bad anatomy|错误人体结构|anatomy_negative
+deformed anatomy|畸形人体结构|anatomy_negative
+distorted proportions|比例失真|anatomy_negative
+extra limbs|多余肢体|anatomy_negative
+missing limbs|缺失肢体|anatomy_negative
+extra arms|多余手臂|anatomy_negative
+extra legs|多余腿|anatomy_negative
+fused limbs|粘连肢体|anatomy_negative
+twisted limbs|扭曲肢体|anatomy_negative
+dislocated joints|关节错位|anatomy_negative
+bad hands|错误手部结构|anatomy_negative
+deformed hands|畸形手|anatomy_negative
+extra fingers|多余手指|anatomy_negative
+missing fingers|缺失手指|anatomy_negative
+fused fingers|粘连手指|anatomy_negative
+too many fingers|手指过多|anatomy_negative
+malformed fingers|畸形手指|anatomy_negative
+broken wrist|手腕异常弯折|anatomy_negative
+long neck|脖子过长|anatomy_negative
+bad feet|错误脚部结构|anatomy_negative
+deformed face|面部畸形|face_negative
+asymmetrical eyes|双眼异常不对称|face_negative
+crossed eyes|异常对眼|face_negative
+misaligned eyes|眼睛位置错位|face_negative
+duplicate face|重复面孔|face_negative
+distorted mouth|嘴部扭曲|face_negative
+bad teeth|异常牙齿|face_negative
+uncanny face|诡异面部|face_negative
+waxy skin|蜡质皮肤|face_negative
+plastic skin|塑料感皮肤|face_negative
+watermark|水印|artifact_negative
+signature|签名|artifact_negative
+text overlay|文字覆盖|artifact_negative
+logo|标志|artifact_negative
+username|用户名文字|artifact_negative
+artist name|作者名文字|artifact_negative
+timestamp|时间戳文字|artifact_negative
+cropped head|头部被裁切|composition_negative
+cropped feet|脚部被裁切|composition_negative
+cut off limbs|肢体被裁切|composition_negative
+out of frame|主体超出画面|composition_negative
+duplicate subject|主体重复|composition_negative
+multiple views|不合理多视角拼接|composition_negative
+bad perspective|错误透视|composition_negative
+tilted horizon|地平线异常倾斜|composition_negative
+cluttered background|背景杂乱|composition_negative
+busy foreground|前景干扰|composition_negative
+unintended blur|非预期模糊|composition_negative
+motion ghosting|运动重影|composition_negative
+identity inconsistency|角色身份不一致|character_negative
+changing hair color|发色异常变化|character_negative
+changing eye color|瞳色异常变化|character_negative
+wrong costume|服装不符合设定|character_negative
+missing signature accessory|缺少标志性配饰|character_negative
+attribute bleeding|角色属性串色|character_negative
+merged characters|角色错误融合|character_negative
+duplicated accessories|配饰重复|character_negative
+inconsistent clothing|服装前后不一致|character_negative
+explicit sexual activity|明确性行为|safety_negative|L3
+minor presenting character|未成年呈现角色|safety_negative|L3
+underage adult content|未成年成人内容|safety_negative|L3
+non consensual content|非自愿内容|safety_negative|L3
+coercion|胁迫内容|safety_negative|L3
+sexual violence|性暴力|safety_negative|L3
+incest theme|乱伦主题|safety_negative|L3
+bestiality|人兽性内容|safety_negative|L3

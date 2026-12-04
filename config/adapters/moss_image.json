@@ -1,0 +1,14 @@
+{
+  "config_version": "1.0.0",
+  "target_model": "MOSS-Image",
+  "organization": "structured_natural_language",
+  "tag_separator": "; ",
+  "weight_syntax": "emphasis_words",
+  "supports_parenthesized_weights": false,
+  "supports_inline_lora": false,
+  "negative_mode": "separate_negative_prompt",
+  "max_characters": 2000,
+  "compression_order": ["weather", "style", "clothing", "camera", "pose", "composition", "lighting", "scene", "character"],
+  "multi_character": {"strategy": "spatial_clauses", "separator": "; ", "attribute_bleeding_guard": "角色名称、独立服饰与空间关系位于同一有边界从句"},
+  "official_verification": "待验证：结构化自然语言和负面提示词策略需按实际 MOSS-Image 版本核对"
+}

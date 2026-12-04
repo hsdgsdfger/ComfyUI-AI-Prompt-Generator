@@ -1,0 +1,14 @@
+{
+  "config_version": "1.0.0",
+  "target_model": "Krea 2",
+  "organization": "natural_language",
+  "tag_separator": ", ",
+  "weight_syntax": "emphasis_words",
+  "supports_parenthesized_weights": false,
+  "supports_inline_lora": false,
+  "negative_mode": "avoidance",
+  "max_characters": 1800,
+  "compression_order": ["weather", "style", "clothing", "camera", "composition", "pose", "scene", "character", "lighting"],
+  "multi_character": {"strategy": "explicit_subjects", "separator": ". ", "attribute_bleeding_guard": "每段重复角色主语并写明空间方位"},
+  "official_verification": "待验证：自然语言强调词与负面规避格式需按实际 Krea 2 版本核对"
+}

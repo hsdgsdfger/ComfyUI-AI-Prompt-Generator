@@ -1,0 +1,120 @@
+{
+  "last_node_id": 6,
+  "last_link_id": 5,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "PromptGenerator",
+      "pos": [40, 80],
+      "size": [390, 650],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        { "name": "override_config", "type": "OVERRIDE_CONFIG", "link": null },
+        { "name": "pipeline_context", "type": "PIPELINE_CONTEXT", "link": null }
+      ],
+      "outputs": [
+        { "name": "positive_prompt_en", "type": "STRING", "slot_index": 0, "links": [1] },
+        { "name": "positive_prompt_zh", "type": "STRING", "slot_index": 1, "links": null },
+        { "name": "negative_prompt_en", "type": "STRING", "slot_index": 2, "links": null },
+        { "name": "negative_prompt_zh", "type": "STRING", "slot_index": 3, "links": null },
+        { "name": "prompt_data", "type": "PROMPT_DATA", "slot_index": 4, "links": null },
+        { "name": "generation_plan", "type": "GENERATION_PLAN", "slot_index": 5, "links": [2] },
+        { "name": "status", "type": "STRING", "slot_index": 6, "links": [3] },
+        { "name": "seed_info", "type": "STRING", "slot_index": 7, "links": null }
+      ],
+      "properties": { "Node name for S&R": "PromptGenerator", "prompt_generator_instance_uuid": "gui_acceptance_instance_001" },
+      "widgets_values": ["Anima", "random", 4, "fixed", 20261204, "Medium", "High", "L0", "", true, "gui_acceptance", "default", "", "", "", "char_generic", 0, "gui_acceptance_instance_001"]
+    },
+    {
+      "id": 2,
+      "type": "ShowText|pysssss",
+      "pos": [500, 80],
+      "size": [420, 220],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [{ "name": "text", "type": "STRING", "link": 1 }],
+      "outputs": [{ "name": "STRING", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "ShowText|pysssss" },
+      "widgets_values": [],
+      "title": "真实列表输出（4 条）"
+    },
+    {
+      "id": 3,
+      "type": "Logger",
+      "pos": [500, 350],
+      "size": [360, 210],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [{ "name": "status", "type": "STRING", "link": 3 }],
+      "outputs": [
+        { "name": "status", "type": "STRING", "links": null },
+        { "name": "log_write_status", "type": "STRING", "slot_index": 1, "links": [4] }
+      ],
+      "properties": { "Node name for S&R": "Logger" },
+      "widgets_values": ["", "INFO", "gui_acceptance_logger", "gui_acceptance", "3", "native_queue"]
+    },
+    {
+      "id": 4,
+      "type": "ShowText|pysssss",
+      "pos": [960, 350],
+      "size": [360, 180],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [{ "name": "text", "type": "STRING", "link": 4 }],
+      "outputs": [{ "name": "STRING", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "ShowText|pysssss" },
+      "widgets_values": [],
+      "title": "Logger 写入结果"
+    },
+    {
+      "id": 5,
+      "type": "StatusMonitor",
+      "pos": [500, 640],
+      "size": [360, 140],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        { "name": "status", "type": "STRING", "link": null },
+        { "name": "generation_plan", "type": "GENERATION_PLAN", "link": 2 },
+        { "name": "pipeline_context", "type": "PIPELINE_CONTEXT", "link": null }
+      ],
+      "outputs": [
+        { "name": "status", "type": "STRING", "links": null },
+        { "name": "status_json", "type": "STRING", "slot_index": 1, "links": [5] }
+      ],
+      "properties": { "Node name for S&R": "StatusMonitor" },
+      "widgets_values": []
+    },
+    {
+      "id": 6,
+      "type": "ShowText|pysssss",
+      "pos": [960, 630],
+      "size": [520, 260],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [{ "name": "text", "type": "STRING", "link": 5 }],
+      "outputs": [{ "name": "STRING", "type": "STRING", "links": null }],
+      "properties": { "Node name for S&R": "ShowText|pysssss" },
+      "widgets_values": [],
+      "title": "Status Monitor 真实计划"
+    }
+  ],
+  "links": [
+    [1, 1, 0, 2, 0, "STRING"],
+    [2, 1, 5, 5, 1, "GENERATION_PLAN"],
+    [3, 1, 6, 3, 0, "STRING"],
+    [4, 3, 1, 4, 0, "STRING"],
+    [5, 5, 1, 6, 0, "STRING"]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": { "ds": { "scale": 0.65, "offset": [0, 0] } },
+  "version": 0.4
+}

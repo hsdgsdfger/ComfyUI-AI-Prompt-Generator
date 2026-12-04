@@ -1,0 +1,2543 @@
+{
+  "schema_version": "1.0.0",
+  "library_version": "1.0.0",
+  "scenes": [
+    {
+      "scene_id": "rainy_cafe_window",
+      "name": "rainy cafe window",
+      "name_zh": "雨天窗边咖啡馆",
+      "theme": "indoor",
+      "description": "雨天窗边咖啡馆，indoor主题场景。",
+      "description_en": "rainy cafe window",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "light rain",
+        "heavy rain",
+        "drizzle",
+        "overcast sky"
+      ],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "leaning",
+        "standing"
+      ],
+      "required_context": [
+        "indoor"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "sunny_library_corner",
+      "name": "sunny library corner",
+      "name_zh": "阳光图书馆角落",
+      "theme": "indoor",
+      "description": "阳光图书馆角落，indoor主题场景。",
+      "description_en": "sunny library corner",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "books"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "quiet_home_study",
+      "name": "quiet home study",
+      "name_zh": "安静家庭书房",
+      "theme": "indoor",
+      "description": "安静家庭书房，indoor主题场景。",
+      "description_en": "quiet home study",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece",
+        "sleepwear"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "standing"
+      ],
+      "required_context": [
+        "desk"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "modern_kitchen",
+      "name": "modern kitchen",
+      "name_zh": "现代厨房",
+      "theme": "indoor",
+      "description": "现代厨房，indoor主题场景。",
+      "description_en": "modern kitchen",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "kitchen"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "greenhouse_interior",
+      "name": "greenhouse interior",
+      "name_zh": "温室内部",
+      "theme": "indoor",
+      "description": "温室内部，indoor主题场景。",
+      "description_en": "greenhouse interior",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "light rain",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "leaning"
+      ],
+      "required_context": [
+        "plants"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature",
+        "furniture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "art_studio",
+      "name": "art studio",
+      "name_zh": "艺术画室",
+      "theme": "indoor",
+      "description": "艺术画室，indoor主题场景。",
+      "description_en": "art studio",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "easel"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "music_room",
+      "name": "music room",
+      "name_zh": "音乐练习室",
+      "theme": "indoor",
+      "description": "音乐练习室，indoor主题场景。",
+      "description_en": "music room",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "standing"
+      ],
+      "required_context": [
+        "instrument"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "cozy_bedroom",
+      "name": "cozy bedroom",
+      "name_zh": "舒适卧室",
+      "theme": "indoor",
+      "description": "舒适卧室，indoor主题场景。",
+      "description_en": "cozy bedroom",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "sleepwear"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "leaning",
+        "reclining"
+      ],
+      "required_context": [
+        "bed"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "traditional_tea_room",
+      "name": "traditional tea room",
+      "name_zh": "传统茶室",
+      "theme": "indoor",
+      "description": "传统茶室，indoor主题场景。",
+      "description_en": "traditional tea room",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "kneeling",
+        "standing"
+      ],
+      "required_context": [
+        "tatami"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "indoor_pool",
+      "name": "indoor swimming pool",
+      "name_zh": "室内泳池",
+      "theme": "indoor",
+      "description": "室内泳池，indoor主题场景。",
+      "description_en": "indoor swimming pool",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "swimwear",
+        "activewear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "swimming"
+      ],
+      "required_context": [
+        "pool"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "architecture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "museum_gallery",
+      "name": "museum gallery",
+      "name_zh": "博物馆展厅",
+      "theme": "indoor",
+      "description": "博物馆展厅，indoor主题场景。",
+      "description_en": "museum gallery",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking"
+      ],
+      "required_context": [
+        "artwork"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "furniture",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "grand_staircase",
+      "name": "grand staircase",
+      "name_zh": "宏伟楼梯厅",
+      "theme": "indoor",
+      "description": "宏伟楼梯厅，indoor主题场景。",
+      "description_en": "grand staircase",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "stairs"
+      ],
+      "required_context": [
+        "stairs"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "architecture",
+        "furniture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "rooftop_greenhouse",
+      "name": "rooftop greenhouse",
+      "name_zh": "屋顶温室",
+      "theme": "urban",
+      "description": "屋顶温室，urban主题场景。",
+      "description_en": "rooftop greenhouse",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard",
+        "thunderstorm"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "leaning"
+      ],
+      "required_context": [
+        "plants"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature",
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "workshop_interior",
+      "name": "workshop interior",
+      "name_zh": "手工工作间",
+      "theme": "indoor",
+      "description": "手工工作间，indoor主题场景。",
+      "description_en": "workshop interior",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "workbench"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "observatory_dome",
+      "name": "observatory dome",
+      "name_zh": "天文台圆顶",
+      "theme": "indoor",
+      "description": "天文台圆顶，indoor主题场景。",
+      "description_en": "observatory dome",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "star filled sky"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "thunderstorm"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "telescope"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "architecture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "forest_clearing",
+      "name": "sunlit forest clearing",
+      "name_zh": "阳光林间空地",
+      "theme": "nature",
+      "description": "阳光林间空地，nature主题场景。",
+      "description_en": "sunlit forest clearing",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "sitting"
+      ],
+      "required_context": [
+        "trees"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "bamboo_path",
+      "name": "bamboo forest path",
+      "name_zh": "竹林小径",
+      "theme": "nature",
+      "description": "竹林小径，nature主题场景。",
+      "description_en": "bamboo forest path",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "light rain",
+        "drizzle",
+        "morning mist"
+      ],
+      "incompatible_weather": [
+        "heavy snow",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "bamboo"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "cherry_blossom_grove",
+      "name": "cherry blossom grove",
+      "name_zh": "樱花林",
+      "theme": "seasonal",
+      "description": "樱花林，seasonal主题场景。",
+      "description_en": "cherry blossom grove",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain",
+        "gentle breeze"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "spring"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "autumn_maple_path",
+      "name": "autumn maple path",
+      "name_zh": "秋日枫林道",
+      "theme": "seasonal",
+      "description": "秋日枫林道，seasonal主题场景。",
+      "description_en": "autumn maple path",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain",
+        "autumn leaves"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "autumn"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "snowy_pine_forest",
+      "name": "snowy pine forest",
+      "name_zh": "积雪松林",
+      "theme": "seasonal",
+      "description": "积雪松林，seasonal主题场景。",
+      "description_en": "snowy pine forest",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "light snow",
+        "heavy snow",
+        "clear sky"
+      ],
+      "incompatible_weather": [
+        "light rain",
+        "heavy rain",
+        "heat haze"
+      ],
+      "compatible_clothing": [
+        "outerwear",
+        "tops",
+        "bottoms",
+        "footwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "winter"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "misty_lake_pier",
+      "name": "misty lake pier",
+      "name_zh": "薄雾湖边栈桥",
+      "theme": "nature",
+      "description": "薄雾湖边栈桥，nature主题场景。",
+      "description_en": "misty lake pier",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "morning mist",
+        "dense fog",
+        "light rain",
+        "overcast sky"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "sitting"
+      ],
+      "required_context": [
+        "lake"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "waterfall_trail",
+      "name": "waterfall trail",
+      "name_zh": "瀑布步道",
+      "theme": "nature",
+      "description": "瀑布步道，nature主题场景。",
+      "description_en": "waterfall trail",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "light rain",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear",
+        "activewear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "climbing"
+      ],
+      "required_context": [
+        "waterfall"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "mountain_overlook",
+      "name": "mountain overlook",
+      "name_zh": "山顶观景台",
+      "theme": "nature",
+      "description": "山顶观景台，nature主题场景。",
+      "description_en": "mountain overlook",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "strong wind",
+        "low clouds"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear",
+        "activewear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "leaning"
+      ],
+      "required_context": [
+        "mountain"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "flower_meadow",
+      "name": "wildflower meadow",
+      "name_zh": "野花草甸",
+      "theme": "nature",
+      "description": "野花草甸，nature主题场景。",
+      "description_en": "wildflower meadow",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "gentle breeze"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "sitting",
+        "dancing"
+      ],
+      "required_context": [
+        "flowers"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "lavender_field",
+      "name": "lavender field",
+      "name_zh": "薰衣草田",
+      "theme": "nature",
+      "description": "薰衣草田，nature主题场景。",
+      "description_en": "lavender field",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "golden hour lighting"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "flowers"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "sunflower_field",
+      "name": "sunflower field",
+      "name_zh": "向日葵田",
+      "theme": "nature",
+      "description": "向日葵田，nature主题场景。",
+      "description_en": "sunflower field",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing"
+      ],
+      "required_context": [
+        "flowers"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "rocky_beach",
+      "name": "rocky beach",
+      "name_zh": "礁石海岸",
+      "theme": "nature",
+      "description": "礁石海岸，nature主题场景。",
+      "description_en": "rocky beach",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "strong wind",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "sitting"
+      ],
+      "required_context": [
+        "sea"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "sandy_beach",
+      "name": "sandy beach",
+      "name_zh": "沙滩",
+      "theme": "nature",
+      "description": "沙滩，nature主题场景。",
+      "description_en": "sandy beach",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "gentle breeze"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard",
+        "heavy snow"
+      ],
+      "compatible_clothing": [
+        "swimwear",
+        "activewear",
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "sitting",
+        "dancing"
+      ],
+      "required_context": [
+        "sea"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "desert_dunes",
+      "name": "desert dunes",
+      "name_zh": "沙漠沙丘",
+      "theme": "nature",
+      "description": "沙漠沙丘，nature主题场景。",
+      "description_en": "desert dunes",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "heat haze",
+        "strong wind",
+        "sandstorm"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "desert"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "lotus_pond",
+      "name": "lotus pond",
+      "name_zh": "荷塘",
+      "theme": "nature",
+      "description": "荷塘，nature主题场景。",
+      "description_en": "lotus pond",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "light rain",
+        "morning mist"
+      ],
+      "incompatible_weather": [
+        "blizzard",
+        "heavy snow"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "pond"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "mossy_cave_entrance",
+      "name": "mossy cave entrance",
+      "name_zh": "覆苔洞穴入口",
+      "theme": "nature",
+      "description": "覆苔洞穴入口，nature主题场景。",
+      "description_en": "mossy cave entrance",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "overcast sky",
+        "light rain",
+        "morning mist"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear",
+        "activewear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "crouching"
+      ],
+      "required_context": [
+        "cave"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "city_crosswalk",
+      "name": "city crosswalk",
+      "name_zh": "城市人行横道",
+      "theme": "urban",
+      "description": "城市人行横道，urban主题场景。",
+      "description_en": "city crosswalk",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing"
+      ],
+      "required_context": [
+        "city"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "neon_alley",
+      "name": "neon alley",
+      "name_zh": "霓虹小巷",
+      "theme": "urban",
+      "description": "霓虹小巷，urban主题场景。",
+      "description_en": "neon alley",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "light rain",
+        "heavy rain",
+        "overcast sky",
+        "wet ground"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "night"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "old_town_street",
+      "name": "old town street",
+      "name_zh": "古镇街道",
+      "theme": "urban",
+      "description": "古镇街道，urban主题场景。",
+      "description_en": "old town street",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "old town"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "subway_platform",
+      "name": "subway platform",
+      "name_zh": "地铁站台",
+      "theme": "urban",
+      "description": "地铁站台，urban主题场景。",
+      "description_en": "subway platform",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "leaning"
+      ],
+      "required_context": [
+        "station"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "train_window",
+      "name": "train window seat",
+      "name_zh": "列车窗边座位",
+      "theme": "urban",
+      "description": "列车窗边座位，urban主题场景。",
+      "description_en": "train window seat",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "train"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "furniture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "rooftop_at_dusk",
+      "name": "rooftop at dusk",
+      "name_zh": "黄昏屋顶",
+      "theme": "urban",
+      "description": "黄昏屋顶，urban主题场景。",
+      "description_en": "rooftop at dusk",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "golden hour lighting",
+        "blue hour lighting"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "rooftop"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "city_bridge",
+      "name": "city bridge",
+      "name_zh": "城市桥梁",
+      "theme": "urban",
+      "description": "城市桥梁，urban主题场景。",
+      "description_en": "city bridge",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain",
+        "strong wind"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "bridge"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "weekend_market",
+      "name": "weekend market",
+      "name_zh": "周末集市",
+      "theme": "urban",
+      "description": "周末集市，urban主题场景。",
+      "description_en": "weekend market",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "market"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "bookstore_cafe",
+      "name": "bookstore cafe",
+      "name_zh": "书店咖啡区",
+      "theme": "urban",
+      "description": "书店咖啡区，urban主题场景。",
+      "description_en": "bookstore cafe",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "books"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "night_bus_stop",
+      "name": "night bus stop",
+      "name_zh": "夜晚公交站",
+      "theme": "urban",
+      "description": "夜晚公交站，urban主题场景。",
+      "description_en": "night bus stop",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "blizzard",
+        "thunderstorm"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "night"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "canal_promenade",
+      "name": "canal promenade",
+      "name_zh": "运河步道",
+      "theme": "urban",
+      "description": "运河步道，urban主题场景。",
+      "description_en": "canal promenade",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain",
+        "morning mist"
+      ],
+      "incompatible_weather": [
+        "blizzard",
+        "thunderstorm"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "canal"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "modern_art_museum",
+      "name": "modern art museum",
+      "name_zh": "现代美术馆",
+      "theme": "urban",
+      "description": "现代美术馆，urban主题场景。",
+      "description_en": "modern art museum",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "sitting"
+      ],
+      "required_context": [
+        "artwork"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "urban",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "university_corridor",
+      "name": "university corridor",
+      "name_zh": "大学走廊",
+      "theme": "urban",
+      "description": "大学走廊，urban主题场景。",
+      "description_en": "university corridor",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "campus"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "record_store",
+      "name": "record store",
+      "name_zh": "唱片店",
+      "theme": "urban",
+      "description": "唱片店，urban主题场景。",
+      "description_en": "record store",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "music"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "botanical_city_park",
+      "name": "botanical city park",
+      "name_zh": "城市植物园",
+      "theme": "urban",
+      "description": "城市植物园，urban主题场景。",
+      "description_en": "botanical city park",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "sitting"
+      ],
+      "required_context": [
+        "plants"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "floating_island",
+      "name": "floating sky island",
+      "name_zh": "浮空岛",
+      "theme": "fantasy",
+      "description": "浮空岛，fantasy主题场景。",
+      "description_en": "floating sky island",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "strong wind",
+        "low clouds"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "balancing"
+      ],
+      "required_context": [
+        "fantasy"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "crystal_cavern",
+      "name": "crystal cavern",
+      "name_zh": "水晶洞窟",
+      "theme": "fantasy",
+      "description": "水晶洞窟，fantasy主题场景。",
+      "description_en": "crystal cavern",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "crouching"
+      ],
+      "required_context": [
+        "crystal"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "ancient_rune_library",
+      "name": "ancient rune library",
+      "name_zh": "古代符文图书馆",
+      "theme": "fantasy",
+      "description": "古代符文图书馆，fantasy主题场景。",
+      "description_en": "ancient rune library",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "walking"
+      ],
+      "required_context": [
+        "runes"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "glowing_mushroom_forest",
+      "name": "glowing mushroom forest",
+      "name_zh": "发光蘑菇森林",
+      "theme": "fantasy",
+      "description": "发光蘑菇森林，fantasy主题场景。",
+      "description_en": "glowing mushroom forest",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "morning mist",
+        "dense fog",
+        "light rain"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "crouching"
+      ],
+      "required_context": [
+        "mushrooms"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "nature"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "castle_tower",
+      "name": "castle tower",
+      "name_zh": "城堡塔楼",
+      "theme": "fantasy",
+      "description": "城堡塔楼，fantasy主题场景。",
+      "description_en": "castle tower",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "strong wind"
+      ],
+      "incompatible_weather": [
+        "thunderstorm"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "leaning"
+      ],
+      "required_context": [
+        "castle"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "alchemy_workshop",
+      "name": "alchemy workshop",
+      "name_zh": "炼金工坊",
+      "theme": "fantasy",
+      "description": "炼金工坊，fantasy主题场景。",
+      "description_en": "alchemy workshop",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "alchemy"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "airship_deck",
+      "name": "airship deck",
+      "name_zh": "飞艇甲板",
+      "theme": "fantasy",
+      "description": "飞艇甲板，fantasy主题场景。",
+      "description_en": "airship deck",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "strong wind",
+        "low clouds"
+      ],
+      "incompatible_weather": [
+        "thunderstorm",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "balancing"
+      ],
+      "required_context": [
+        "airship"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "underwater_ruin",
+      "name": "underwater ruin",
+      "name_zh": "水下遗迹",
+      "theme": "fantasy",
+      "description": "水下遗迹，fantasy主题场景。",
+      "description_en": "underwater ruin",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [],
+      "incompatible_weather": [],
+      "compatible_clothing": [
+        "activewear",
+        "swimwear"
+      ],
+      "compatible_actions": [
+        "swimming",
+        "floating"
+      ],
+      "required_context": [
+        "underwater"
+      ],
+      "forbidden_context": [
+        "dry_land"
+      ],
+      "exception_conditions": [],
+      "prop_subcategories": [
+        "fantasy",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "ice_palace",
+      "name": "ice palace",
+      "name_zh": "冰晶宫殿",
+      "theme": "fantasy",
+      "description": "冰晶宫殿，fantasy主题场景。",
+      "description_en": "ice palace",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "light snow",
+        "clear sky"
+      ],
+      "incompatible_weather": [
+        "heat haze",
+        "heavy rain"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "dancing"
+      ],
+      "required_context": [
+        "ice"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "cloud_staircase",
+      "name": "cloud staircase",
+      "name_zh": "云端阶梯",
+      "theme": "fantasy",
+      "description": "云端阶梯，fantasy主题场景。",
+      "description_en": "cloud staircase",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "low clouds"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "standing",
+        "walking",
+        "stairs",
+        "balancing"
+      ],
+      "required_context": [
+        "clouds"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "fantasy",
+        "architecture"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "winter_holiday_market",
+      "name": "winter holiday market",
+      "name_zh": "冬季节日集市",
+      "theme": "seasonal",
+      "description": "冬季节日集市，seasonal主题场景。",
+      "description_en": "winter holiday market",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "light snow",
+        "clear sky",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "heat haze",
+        "heavy rain"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing",
+        "leaning"
+      ],
+      "required_context": [
+        "winter"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "spring_picnic_lawn",
+      "name": "spring picnic lawn",
+      "name_zh": "春日野餐草坪",
+      "theme": "seasonal",
+      "description": "春日野餐草坪，seasonal主题场景。",
+      "description_en": "spring picnic lawn",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky",
+        "gentle breeze"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses"
+      ],
+      "compatible_actions": [
+        "sitting",
+        "standing",
+        "walking"
+      ],
+      "required_context": [
+        "spring"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "summer_fireworks_riverbank",
+      "name": "summer fireworks riverbank",
+      "name_zh": "夏日烟花河岸",
+      "theme": "seasonal",
+      "description": "夏日烟花河岸，seasonal主题场景。",
+      "description_en": "summer fireworks riverbank",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "heavy rain",
+        "thunderstorm"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "walking"
+      ],
+      "required_context": [
+        "summer"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature",
+        "urban"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "autumn_harvest_barn",
+      "name": "autumn harvest barn",
+      "name_zh": "秋日丰收谷仓",
+      "theme": "seasonal",
+      "description": "秋日丰收谷仓，seasonal主题场景。",
+      "description_en": "autumn harvest barn",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "blizzard"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "one_piece",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "standing",
+        "sitting",
+        "leaning"
+      ],
+      "required_context": [
+        "autumn"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "nature",
+        "furniture",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    },
+    {
+      "scene_id": "new_year_old_town",
+      "name": "new year old town",
+      "name_zh": "新年古镇",
+      "theme": "seasonal",
+      "description": "新年古镇，seasonal主题场景。",
+      "description_en": "new year old town",
+      "compatible_scenes": [],
+      "incompatible_scenes": [],
+      "compatible_weather": [
+        "clear sky",
+        "light snow",
+        "cloudy sky"
+      ],
+      "incompatible_weather": [
+        "heat haze"
+      ],
+      "compatible_clothing": [
+        "tops",
+        "bottoms",
+        "dresses",
+        "outerwear"
+      ],
+      "compatible_actions": [
+        "walking",
+        "standing"
+      ],
+      "required_context": [
+        "festival"
+      ],
+      "forbidden_context": [
+        "underwater"
+      ],
+      "exception_conditions": [
+        "allow_creative_contrast"
+      ],
+      "prop_subcategories": [
+        "urban",
+        "props"
+      ],
+      "version": "1.0.0",
+      "source_type": "builtin"
+    }
+  ],
+  "content_sha256": "aab48961325e4912a8c0ba3fb42dc9e683b1385841626685a0f2c1ce0d2049b6"
+}

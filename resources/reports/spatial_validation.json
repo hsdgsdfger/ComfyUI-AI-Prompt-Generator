@@ -1,0 +1,13 @@
+{
+  "scene_count": 61,
+  "pose_count": 272,
+  "unique_pose_structures": 272,
+  "scene_themes": {
+    "fantasy": 10,
+    "indoor": 14,
+    "nature": 13,
+    "seasonal": 8,
+    "urban": 16
+  },
+  "passed": true
+}

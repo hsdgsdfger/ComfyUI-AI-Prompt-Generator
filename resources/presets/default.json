@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "presets": [
+    {
+      "preset_id": "preset_cafe_portrait",
+      "name": "雨天窗边人像",
+      "description": "使用真实场景与姿势规划器的普通提示词预设。",
+      "character_references": [{"character_id": "char_generic", "probability": 1.0}],
+      "locked_character_id": "",
+      "style_preferences": ["cinematic lighting"],
+      "scene_preferences": ["rainy_cafe_window"],
+      "pose_preferences": [],
+      "clothing_preferences": ["trench coat", "turtleneck"],
+      "content_level": "L1",
+      "random_weights": {"scene": 3, "pose": 5, "style": 3},
+      "exclusions": [],
+      "output_format": "default",
+      "version": "1.0.0",
+      "revision": 1,
+      "created_at": "2026-12-04T00:00:00Z",
+      "updated_at": "2026-12-04T00:00:00Z"
+    }
+  ]
+}

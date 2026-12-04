@@ -1,0 +1,367 @@
+[INFO] setup plugin alembic.autogenerate.schemas
+[INFO] setup plugin alembic.autogenerate.tables
+[INFO] setup plugin alembic.autogenerate.types
+[INFO] setup plugin alembic.autogenerate.constraints
+[INFO] setup plugin alembic.autogenerate.defaults
+[INFO] setup plugin alembic.autogenerate.comments
+[INFO] setup plugin alembic.ext.checkconstraint_byname
+[WARNING] On windows we are currently forcing single GPU mode in ComfyUI due to a Nvidia related issue, if you want to disable this use: --cuda-device all
+[INFO] Setting output directory to: C:\Users\Firefly\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38458325883118594\agents\m_0cwGfxBTSzX\comfy_test\output
+[INFO] Setting user directory to: C:\Users\Firefly\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38458325883118594\agents\m_0cwGfxBTSzX\comfy_test\user
+[INFO] 
+Prestartup times for custom nodes:
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\rgthree-comfy
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Easy-Use
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\XB_ToolBox
+[INFO] 
+E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\.venv\Lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[INFO] Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[INFO] Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[INFO] Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[INFO] Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[INFO] Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+[INFO] Checkpoint files will always be loaded safely.
+[INFO] Total VRAM 8124 MB, total RAM 32371 MB
+[INFO] pytorch version: 2.12.1+cu130
+[INFO] Set vram state to: NORMAL_VRAM
+[INFO] Device: cuda:0 NVIDIA GeForce RTX 5070 Laptop GPU : cudaMallocAsync
+[INFO] Using async weight offloading with 2 streams
+[INFO] Enabled pinned memory 12948.0
+[INFO] Using pytorch attention
+[INFO] aimdo: src-win/cuda-detour.c:38:INFO:aimdo_setup_hooks: installing 6 hooks
+[INFO] aimdo: src/control.c:269:INFO:comfy-aimdo NVML pressure enabled
+[INFO] aimdo: src-win/shmem-detect.c:76:INFO:comfy-aimdo DXCore adapter match: NVIDIA GeForce RTX 5070 Laptop GPU runtime_luid=00000000:00011d95
+[INFO] aimdo: src-win/shmem-detect.c:112:INFO:comfy-aimdo WDDM adapter match: NVIDIA GeForce RTX 5070 Laptop GPU runtime_luid=00000000:00011d95 dxgi_luid=00000000:00011d95
+[INFO] aimdo: src/control.c:284:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 5070 Laptop GPU (VRAM: 8123 MB)
+[INFO] DynamicVRAM support detected and enabled
+[INFO] Python version: 3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]
+[INFO] ComfyUI version: 0.47.0
+[INFO] comfy-aimdo version: 0.6.0
+[INFO] comfy-kitchen version: 0.2.42
+[INFO] Setting temp directory to: C:\Users\Firefly\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38458325883118594\agents\m_0cwGfxBTSzX\comfy_test\temp\temp
+[INFO] comfyui-frontend-package version: 1.59.15
+[INFO] comfyui-workflow-templates version: 0.11.123
+[INFO] comfyui-embedded-docs version: 0.5.18
+[INFO] comfy-aimdo version: 0.6.0
+[INFO] comfy-kitchen version: 0.2.42
+[INFO] [Prompt Server] web root: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\.venv\Lib\site-packages\comfyui_frontend_package\static
+[INFO] Asset seeder disabled
+[INFO] No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[WARNING] Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\nodes.py", line 2276, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1019, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1156, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1214, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: 'E:\\Game\\ComfyUI-Installs\\Anima模型\\ComfyUI\\custom_nodes\\ai-pose-gallery-zh\\__init__.py'
+
+[WARNING] Cannot import E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ai-pose-gallery-zh module for custom nodes: [Errno 2] No such file or directory: 'E:\\Game\\ComfyUI-Installs\\Anima模型\\ComfyUI\\custom_nodes\\ai-pose-gallery-zh\\__init__.py'
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.sessions\38458325883118594\agents\m_0cwGfxBTSzX\comfy_test\data
+[INFO] Automatically register web folder web for comfyui-ai-prompt-generator
+[AnimaWardrobeV6] v6.30.0 路由已注册: pools / contract / scenes / characters / thumb / roll-options / roll / presets / favorites / outfit-library / outfit-library-override / outfit-library-scene-override / characters(save|delete|reset|thumb|thumb-clear|detail) / health（前缀 v6 + v5 + v4 + v3 四挂）
+[Crystools [0;32mINFO[0m] Crystools version: 1.27.4
+[Crystools [0;32mINFO[0m] Platform release: 11
+[Crystools [0;32mINFO[0m] JETSON: Not detected.
+[Crystools [0;32mINFO[0m] CPU: 13th Gen Intel(R) Core(TM) i7-13650HX - Arch: AMD64 - OS: Windows 11
+[Crystools [0;32mINFO[0m] pynvml (NVIDIA) initialized.
+[Crystools [0;32mINFO[0m] GPU/s:
+[Crystools [0;32mINFO[0m] 0) NVIDIA GeForce RTX 5070 Laptop GPU
+[Crystools [0;32mINFO[0m] NVIDIA Driver: 621.24
+[DanbooruAnima] tags_enhanced.csv 中文名加载完成: 50116 条
+[DanbooruAnima] 中文索引就绪: 276144 词条, 367673 标签, 5370 汉字, 来源=E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Danbooru-Anima-Prompt\py\zh_cn
+[vec_search] 语义搜索路由已注册
+[DanbooruAnima] 语义搜索路由已注册
+[DanbooruAnima] 检测到 UI 语言: zh-CN
+[DanbooruAnima] 翻译字典已加载: ['zh-CN', 'ja-JP', 'ko-KR', 'en-US']
+[GelbooruAPI] 模块已加载 (需调用 set_credentials(api_key, user_id) 设置认证)
+[DanbooruAnima] Gelbooru 节点已加载
+[AnimaRandom] 中文角色索引已加载: 21017 角色, 45024 中文条目, 3590 汉字
+[AnimaRandom] 随机提示词 API 路由已注册
+[AnimaRandom] 角色卡 API 路由已注册
+[Gelbooru] API 路由已注册
+[DanbooruAnima] API 路由已注册
+[DanbooruAnima] 节点已加载: 20 个
+  ├── DanbooruTagClassifier
+  ├── AnimaPromptConverter
+  ├── DanbooruBrowser
+  ├── AnimaDexBrowser
+  ├── TagMapper
+  ├── DanbooruText
+  ├── DanbooruTextConcat
+  ├── DanbooruTextAdvanced
+  ├── DanbooruTagPreview
+  ├── DanbooruTextPassthrough
+  ├── DanbooruTagDedup
+  ├── AnimaRandomPrompt
+  ├── GelbooruBrowser
+  ├── AnimaPromptCreator
+  ├── NewbiePromptCreator
+  ├── AnimaImageScaleByAspectRatio
+  ├── AnimaResolutionSelector
+  ├── AnimaGroupIgnoreManager
+  ├── AnimaGroupMuteManager
+  ├── ArtistPicker
+[ComfyUI-Easy-Use] server: v1.4.2 Loaded
+[ComfyUI-Easy-Use] web root: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Easy-Use\web_version/v2 Loaded
+[INFO] ComfyUI-GGUF: Allowing full torch compile
+[INFO] ### Loading: ComfyUI-Impact-Pack (V9.3)
+[WARNING] Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\nodes.py", line 2276, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1023, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Impact-Pack\__init__.py", line 43, in <module>
+    import impact.impact_server  # to load server api
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Impact-Pack\modules\impact\impact_server.py", line 12, in <module>
+    import impact.bridge_nodes as bridge_nodes
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Impact-Pack\modules\impact\bridge_nodes.py", line 14, in <module>
+    from impact import core
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Impact-Pack\modules\impact\core.py", line 8, in <module>
+    from segment_anything import SamPredictor, sam_model_registry
+ModuleNotFoundError: No module named 'segment_anything'
+
+[WARNING] Cannot import E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Impact-Pack module for custom nodes: No module named 'segment_anything'
+[K2-Editorial] v1.20.17 已加载：['K2EditorialBuilder']
+[WARNING] KJNodes: PatchTritonVAE node could not be imported. PatchTritonVAE will be unavailable.
+Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-KJNodes\nodes\triton_vae.py", line 11, in <module>
+    import triton
+ModuleNotFoundError: No module named 'triton'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-KJNodes\__init__.py", line 396, in <module>
+    from .nodes.triton_vae import PatchTritonVAE
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-KJNodes\nodes\triton_vae.py", line 14, in <module>
+    raise ImportError("PatchTritonVAE requires triton (pip install triton, or triton-windows)") from e
+ImportError: PatchTritonVAE requires triton (pip install triton, or triton-windows)
+[INFO] [LoRA-Manager] Found LoRA roots:
+ - E:/Game/ComfyUI-Installs/Anima模型/ComfyUI/models/loras
+[INFO] [LoRA-Manager] Found checkpoint roots:
+ - E:/Game/ComfyUI-Installs/Anima模型/ComfyUI/models/checkpoints
+ - E:/Game/ComfyUI-Installs/Anima模型/ComfyUI/models/diffusion_models
+ - E:/Game/ComfyUI-Installs/Anima模型/ComfyUI/models/unet
+[INFO] [LoRA-Manager] Found embedding roots:
+ - E:/Game/ComfyUI-Installs/Anima模型/ComfyUI/models/embeddings
+[INFO] [LoRA-Manager] Found other model roots:[]
+[INFO] [LoRA-Manager] No valid other-model folders found in configuration
+[INFO] [LoRA-Manager] Symlink cache loaded with 0 mappings
+[INFO] [LoRA-Manager] Symlink mappings restored from cache in 3.22 ms
+[INFO] [LoRA-Manager] Updated folder paths from ComfyUI
+[INFO] [LoRA-Manager] Detected async ComfyUI execution, installing async metadata hooks
+[INFO] [LoRA-Manager] Metadata collection hooks installed for runtime values
+[INFO] [LoRA-Manager] ComfyUI Metadata Collector initialized
+[INFO] [LoRA-Manager] Example images path: 
+[INFO] [LoRA-Manager] Added static route for locales: /locales -> E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Lora-Manager\locales
+✨提示词小助手 V2.0.6 已启动
+[提示词工具] ✅ 互通节点已加载（版本 2.0）：/prompt_sync/ping 可用
+(pysssss:WD14Tagger) [DEBUG] Available ORT providers: AzureExecutionProvider, CPUExecutionProvider
+(pysssss:WD14Tagger) [DEBUG] Using ORT providers: CUDAExecutionProvider, CPUExecutionProvider
+### ComfyUI-Workflow-Encrypt: Copy .js from 'E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Workflow-Encrypt\js\comfyui-workflow-encrypt.js' to 'E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\web\extensions\comfyui-workflow-encrypt'
+------------------------------------------
+Comfyroll Studio v1.76 :  175 Nodes Loaded
+------------------------------------------
+** For changes, please see patch notes at https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/Patch_Notes.md
+** For help, please see the wiki at https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki
+------------------------------------------
+USDU batch patches applied successfully.
+[INFO] USDU batch patches applied successfully.
+使用mediapipe新API (v1.2.2)
+[INFO] [GoohaiTools] 98 nodes loaded | ColorWidget enabled
+
+[rgthree-comfy] Loaded 48 exciting nodes. 🎉
+
+[rgthree-comfy] ComfyUI's new Node 2.0 rendering may be incompatible with some rgthree-comfy nodes and features, breaking some rendering as well as losing the ability to access a node's properties (a vital part of many nodes). It also appears to run MUCH more slowly spiking CPU usage and causing jankiness and unresponsiveness, especially with large workflows. Personally I am not planning to use the new Nodes 2.0 and, unfortunately, am not able to invest the time to investigate and overhaul rgthree-comfy where needed. If you have issues when Nodes 2.0 is enabled, I'd urge you to switch it off as well and join me in hoping ComfyUI is not planning to deprecate the existing, stable canvas rendering all together.
+
+[XB-SageAttn] GPU: CUDA, Sage节点已就绪
+✅ [XB-BOX] ffmpeg: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\.venv\Lib\site-packages\imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe
+[XB-llama] 模型卸载钩子已注册!
+[XB-llama] GPU 检测: CUDA (NVIDIA), NVIDIA GeForce RTX 5070 Laptop GPU, VRAM=7.9GB, factor=1.55
+
+
+
+XB CosyVoice3 Custom Nodes Loaded - Version 1.2.1
+[XB-BOX] 参考图库端点已注册：/xb_toolbox/gallery/{settings,catalogue,image}
+
+     ██╗███████╗██╗
+     ██║╚══███╔╝██║
+     ██║  ███╔╝ ██║
+██   ██║ ███╔╝  ██║
+╚█████╔╝███████╗███████╗
+ ╚════╝ ╚══════╝╚══════╝
+==================================================
+🚀 [XB-BOX] XB_ToolBox Core Modules Loaded Successfully!
+==================================================
+
+[INFO] 
+Import times for custom nodes:
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\websocket_image_save.py
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-zh-CN-Localization
+[INFO]    0.0 seconds (IMPORT FAILED): E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ai-pose-gallery-zh
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-PromptTextSaver
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\comfyui-save-image-organized
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-GGUF
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-PromptSync
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AnimaPromptDecoupler
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-WD14-Tagger
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Prompt-Stash
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\anima-random-prompt
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI_essentials
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\Comfyui-Anima-Wardrobe-V6
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\Comfyui-K2-Editorial
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\comfyui-danbooru-prompt-combiner
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\gguf
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\Rebalance-Pack
+[INFO]    0.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI_UltimateSDUpscale
+[INFO]    0.1 seconds (IMPORT FAILED): E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Impact-Pack
+[INFO]    0.1 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\Comfyui-Anima-Tools
+[INFO]    0.1 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Workflow-Encrypt
+[INFO]    0.1 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-KJNodes
+[INFO]    0.1 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\rgthree-comfy
+[INFO]    0.2 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator
+[INFO]    0.2 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Prompt-Assistant
+[INFO]    0.2 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI_VNCCS_Utils
+[INFO]    0.3 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\Anomalous_Model_Browser
+[INFO]    0.4 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Custom-Scripts
+[INFO]    0.4 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI_LayerStyle
+[INFO]    0.4 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\XB_ToolBox
+[INFO]    0.6 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\Goohaitools-comfyui
+[INFO]    0.7 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI_Comfyroll_CustomNodes
+[INFO]    0.9 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Crystools
+[INFO]    1.2 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Lora-Manager
+[INFO]    6.0 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Easy-Use
+[INFO]    6.4 seconds: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Danbooru-Anima-Prompt
+[INFO] 
+[INFO] Using RAM pressure cache.
+[INFO] ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[INFO] [LoRA-Manager] Deduplicate: removed 0 history rows, 0 queue rows, 0 orphaned queue rows
+[INFO] Starting server
+
+[INFO] [LoRA-Manager] Pending-delete startup restored 0 indexed batches
+[WARNING] [LoRA-Manager] Duplicate filename conflict detected: 1 lora filename(s) are shared by 2 files total, causing ambiguity in Lora resolution. Open the Doctor panel to resolve one-click.
+[INFO] [LoRA-Manager] Recipe scan directory: E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\models\loras\recipes
+[INFO] [LoRA-Manager] Recipe cache miss: performing full directory scan
+[INFO] [LoRA-Manager] Lora cache hydrated from persisted snapshot with 111 models
+[INFO] To see the GUI go to: http://127.0.0.1:8189
+[INFO] [LoRA-Manager] Checkpoint cache hydrated from persisted snapshot with 12 models
+[INFO] [LoRA-Manager] Recipe cache initialized in 0.07 seconds. Found 0 recipes
+[INFO] [LoRA-Manager] FTS index validated, reusing existing index with 0 recipes
+[INFO] [LoRA-Manager] Workflow cache initialized in 0.04 seconds. Found 0 models
+[INFO] [LoRA-Manager] Wildcard cache initialized in 0.06 seconds. Found 0 models
+[INFO] [LoRA-Manager] Other cache initialized in 0.08 seconds. Found 0 models
+[INFO] [LoRA-Manager] Embedding cache initialized in 0.10 seconds. Found 0 models
+[INFO] got prompt
+[INFO] Prompt executed in 0.47 seconds
+[INFO] ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii-job for more information.
+[INFO] got prompt
+[prompt-combiner] 图片元数据钩子就绪: SaveImage, SaveImageAdvanced, SaveImageDataSetToFolder, SaveImageTextDataSetToFolder, PromptCombinerSaveImage, easy saveImageLazy, SaveImageWithAlpha, SaveImageKJ, SaveImageWithPromptText, SaveImageClean, SaveImageJPG_GH, SaveImages, SaveImageWebsocket
+[INFO] Prompt executed in 0.52 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.47 seconds
+[INFO] got prompt
+[ERROR] !!! Exception during processing !!! 图片批次 2 与 prompt_data 数量 1 不一致
+[ERROR] Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 568, in execute
+    output_data, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 353, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Lora-Manager\py\metadata_collector\metadata_hook.py", line 177, in async_map_node_over_list_with_metadata
+    results = await original_map_node_over_list(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 321, in _async_map_node_over_list
+    await process_inputs(input_data_all, 0, input_is_list=input_is_list)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 315, in process_inputs
+    result = f(**inputs)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator\nodes\metadata_nodes.py", line 21, in attach
+    return attach_metadata(images, prompt_data, extra_pnginfo, prompt)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator\metadata\attach.py", line 60, in attach_metadata
+    raise ValueError(f"图片批次 {shape[0]} 与 prompt_data 数量 {len(items)} 不一致")
+ValueError: 图片批次 2 与 prompt_data 数量 1 不一致
+
+[INFO] Prompt executed in 0.45 seconds
+[INFO] got prompt
+[INFO] got prompt
+[INFO] Prompt executed in 0.44 seconds
+[INFO] Prompt executed in 0.48 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.31 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.32 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.34 seconds
+[INFO] got prompt
+[ERROR] !!! Exception during processing !!! 图片批次 2 与 prompt_data 数量 1 不一致
+[ERROR] Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 568, in execute
+    output_data, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 353, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Lora-Manager\py\metadata_collector\metadata_hook.py", line 177, in async_map_node_over_list_with_metadata
+    results = await original_map_node_over_list(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 321, in _async_map_node_over_list
+    await process_inputs(input_data_all, 0, input_is_list=input_is_list)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 315, in process_inputs
+    result = f(**inputs)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator\nodes\metadata_nodes.py", line 21, in attach
+    return attach_metadata(images, prompt_data, extra_pnginfo, prompt)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator\metadata\attach.py", line 60, in attach_metadata
+    raise ValueError(f"图片批次 {shape[0]} 与 prompt_data 数量 {len(items)} 不一致")
+ValueError: 图片批次 2 与 prompt_data 数量 1 不一致
+
+[INFO] Prompt executed in 0.33 seconds
+[INFO] got prompt
+[INFO] got prompt
+[INFO] Prompt executed in 0.37 seconds
+[INFO] Prompt executed in 0.36 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.29 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.32 seconds
+[INFO] got prompt
+[INFO] Prompt executed in 0.31 seconds
+[INFO] got prompt
+[ERROR] !!! Exception during processing !!! 图片批次 2 与 prompt_data 数量 1 不一致
+[ERROR] Traceback (most recent call last):
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 568, in execute
+    output_data, output_ui, has_subgraph, has_pending_tasks = await get_output_data(prompt_id, unique_id, obj, input_data_all, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 353, in get_output_data
+    return_values = await _async_map_node_over_list(prompt_id, unique_id, obj, input_data_all, obj.FUNCTION, allow_interrupt=True, execution_block_cb=execution_block_cb, pre_execute_cb=pre_execute_cb, v3_data=v3_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-Lora-Manager\py\metadata_collector\metadata_hook.py", line 177, in async_map_node_over_list_with_metadata
+    results = await original_map_node_over_list(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 321, in _async_map_node_over_list
+    await process_inputs(input_data_all, 0, input_is_list=input_is_list)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\execution.py", line 315, in process_inputs
+    result = f(**inputs)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator\nodes\metadata_nodes.py", line 21, in attach
+    return attach_metadata(images, prompt_data, extra_pnginfo, prompt)
+  File "E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\custom_nodes\ComfyUI-AI-Prompt-Generator\metadata\attach.py", line 60, in attach_metadata
+    raise ValueError(f"图片批次 {shape[0]} 与 prompt_data 数量 {len(items)} 不一致")
+ValueError: 图片批次 2 与 prompt_data 数量 1 不一致
+
+[INFO] Prompt executed in 0.29 seconds
+[INFO] got prompt
+[INFO] got prompt
+[INFO] Prompt executed in 0.33 seconds
+[INFO] Prompt executed in 0.30 seconds

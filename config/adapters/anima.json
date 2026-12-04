@@ -1,0 +1,14 @@
+{
+  "config_version": "1.0.0",
+  "target_model": "Anima",
+  "organization": "tags",
+  "tag_separator": ", ",
+  "weight_syntax": "parenthesized_colon",
+  "supports_parenthesized_weights": true,
+  "supports_inline_lora": true,
+  "negative_mode": "separate_negative_prompt",
+  "max_characters": 1200,
+  "compression_order": ["weather", "style", "lighting", "clothing", "composition", "pose", "scene", "character"],
+  "multi_character": {"strategy": "break_segments", "separator": " BREAK ", "attribute_bleeding_guard": "每个角色独立标签段，段间使用 BREAK"},
+  "official_verification": "待验证：权重与 BREAK 规则需按用户实际 Anima 版本核对"
+}

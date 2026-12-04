@@ -1,0 +1,16 @@
+[
+  {
+    "left": "voc_clothing_accessories_dress_shirt",
+    "right": "voc_clothing_accessories_shirt_dress",
+    "text_ratio": 0.4545,
+    "token_similarity": 1.0,
+    "resolution": "需人工语义复核；不自动删除"
+  },
+  {
+    "left": "voc_composition_lighting_weather_symmetrical_composition",
+    "right": "voc_composition_lighting_weather_asymmetrical_composition",
+    "text_ratio": 0.9787,
+    "token_similarity": 0.3333,
+    "resolution": "需人工语义复核；不自动删除"
+  }
+]

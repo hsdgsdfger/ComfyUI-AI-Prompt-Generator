@@ -1,0 +1,160 @@
+short hair|短发|hair
+medium hair|中长发|hair
+long hair|长发|hair
+very long hair|超长发|hair
+bob cut|波波头|hair
+pixie cut|精灵短发|hair
+cropped hair|利落超短发|hair
+asymmetrical bob|不对称波波头|hair
+blunt bob|齐切波波头|hair
+layered hair|层次剪裁发型|hair
+wavy hair|波浪发|hair
+curly hair|卷发|hair
+coily hair|紧密小卷发|hair
+straight hair|直发|hair
+messy hair|凌乱发型|hair
+sleek hair|顺滑贴服发型|hair
+voluminous hair|蓬松丰盈发型|hair
+fine hair|细软发质|hair
+thick hair|浓密发量|hair
+braided hair|编发|hair
+single braid|单股辫子|hair
+twin braids|双股辫子|hair
+french braid|法式编发|hair
+fishtail braid|鱼骨辫|hair
+crown braid|皇冠编发|hair
+ponytail|马尾|hair
+high ponytail|高马尾|hair
+low ponytail|低马尾|hair
+side ponytail|侧马尾|hair
+twin tails|双马尾|hair
+hair bun|发髻|hair
+high bun|高发髻|hair
+low bun|低发髻|hair
+messy bun|慵懒丸子头|hair
+double buns|双丸子头|hair
+half up hair|半扎发|hair
+hair down|披发|hair
+elegant updo|优雅盘发|hair
+dreadlocks|脏辫|hair
+buzz cut|寸头|hair
+undercut|侧削短发|hair
+side swept bangs|侧分刘海|hair
+blunt bangs|齐刘海|hair
+wispy bangs|轻薄刘海|hair
+curtain bangs|八字刘海|hair
+center parted hair|中分发型|hair
+side parted hair|偏分发型|hair
+hair over one eye|遮住单眼的发型|hair
+ahoge|翘起的一缕呆毛|hair
+black hair|黑发|hair_color
+brown hair|棕发|hair_color
+dark brown hair|深棕发|hair_color
+light brown hair|浅棕发|hair_color
+blonde hair|金发|hair_color
+platinum blonde hair|铂金金发|hair_color
+red hair|红发|hair_color
+auburn hair|红褐发|hair_color
+ginger hair|姜红发|hair_color
+silver hair|银发|hair_color
+white hair|白发|hair_color
+grey hair|灰发|hair_color
+blue hair|蓝发|hair_color
+green hair|绿发|hair_color
+purple hair|紫发|hair_color
+pink hair|粉发|hair_color
+pastel hair|柔和浅彩发色|hair_color
+multicolored hair|多色头发|hair_color
+gradient hair|渐变发色|hair_color
+streaked hair|挑染头发|hair_color
+blue eyes|蓝眼睛|eyes
+green eyes|绿眼睛|eyes
+brown eyes|棕眼睛|eyes
+amber eyes|琥珀色眼睛|eyes
+hazel eyes|浅褐绿色眼睛|eyes
+grey eyes|灰眼睛|eyes
+violet eyes|紫罗兰色眼睛|eyes
+red eyes|红眼睛|eyes
+golden eyes|金色眼睛|eyes
+black eyes|深黑眼睛|eyes
+heterochromia|异色瞳|eyes
+almond eyes|杏仁眼|eyes
+round eyes|圆眼|eyes
+upturned eyes|上扬眼|eyes
+downturned eyes|下垂眼|eyes
+narrow eyes|狭长眼|eyes
+large eyes|大眼睛|eyes
+deep set eyes|深邃眼窝|eyes
+hooded eyes|内折眼皮|eyes
+monolid eyes|单眼皮|eyes
+double eyelids|双眼皮|eyes
+long eyelashes|长睫毛|eyes
+thick eyebrows|浓眉|eyes
+arched eyebrows|弯眉|eyes
+straight eyebrows|平眉|eyes
+freckles|雀斑|face
+beauty mark|美人痣|face
+dimples|酒窝|face
+high cheekbones|高颧骨|face
+soft facial features|柔和五官|face
+sharp facial features|轮廓分明五官|face
+oval face|鹅蛋脸|face
+round face|圆脸|face
+square face|方脸|face
+heart shaped face|心形脸|face
+pointed chin|尖下巴|face
+strong jawline|清晰下颌线|face
+small nose|小巧鼻子|face
+straight nose|挺直鼻梁|face
+full lips|饱满嘴唇|face
+thin lips|薄嘴唇|face
+pale skin|白皙肤色|skin
+fair skin|明亮肤色|skin
+light skin|浅肤色|skin
+medium skin|自然中等肤色|skin
+tan skin|日晒小麦肤色|skin
+brown skin|棕色肤色|skin
+dark skin|深肤色|skin
+porcelain skin|瓷白细腻肤色|skin
+rosy cheeks|红润双颊|skin
+slender build|纤细体型|body
+athletic build|运动型体型|body
+muscular build|肌肉体型|body
+curvy build|曲线体型|body
+petite build|娇小体型|body
+tall stature|高挑身形|body
+short stature|娇小身高|body
+broad shoulders|宽肩|body
+narrow shoulders|窄肩|body
+long legs|长腿|body
+neutral expression|平静表情|expression
+gentle smile|温柔微笑|expression
+bright smile|明朗笑容|expression
+subtle smile|淡淡微笑|expression
+open mouth smile|露齿笑容|expression
+laughing|开心大笑|expression
+grinning|咧嘴笑|expression
+smirk|得意微笑|expression
+serious expression|严肃表情|expression
+stern expression|严厉表情|expression
+calm expression|镇定表情|expression
+thoughtful expression|若有所思|expression
+curious expression|好奇表情|expression
+surprised expression|惊讶表情|expression
+wide eyed surprise|睁大眼睛的惊讶|expression
+worried expression|担忧表情|expression
+anxious expression|焦虑表情|expression
+sad expression|悲伤表情|expression
+tearful eyes|含泪双眼|expression
+crying|哭泣|expression
+angry expression|愤怒表情|expression
+annoyed expression|不悦表情|expression
+confused expression|困惑表情|expression
+determined expression|坚定表情|expression
+confident expression|自信表情|expression
+shy expression|羞涩表情|expression
+embarrassed expression|尴尬表情|expression
+sleepy expression|困倦表情|expression
+relaxed expression|放松表情|expression
+content expression|满足表情|expression
+adult artistic nude figure|成年艺术裸体人物|adult_art_nonexplicit|L3

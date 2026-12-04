@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prompt Generator prompt_metadata",
+  "type": "object",
+  "required": ["schema_version", "batch_id", "item_id", "item_index", "prompt_generator_data"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "batch_id": {"type": "string"},
+    "item_id": {"type": "string"},
+    "item_index": {"type": "integer", "minimum": 0},
+    "prompt_generator_data": {"$ref": "prompt_data.schema.json"},
+    "workflow_reference": {"type": "object"}
+  }
+}

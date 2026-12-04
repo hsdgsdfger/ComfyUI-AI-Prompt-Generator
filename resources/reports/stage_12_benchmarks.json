@@ -1,0 +1,234 @@
+{
+  "environment": {
+    "comfyui_version": "v0.47.0",
+    "logical_cpu": 20,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "poses": 272,
+    "python": "3.13.12",
+    "scenes": 61,
+    "vocabulary_entries": 918
+  },
+  "measurements": [
+    {
+      "final_tracemalloc_bytes": 363164,
+      "handle_delta": 0,
+      "handle_delta_limit": 40,
+      "operation": "continuous_12_rounds_x_8",
+      "peak_tracemalloc_bytes": 7719019,
+      "seconds": 3.9439
+    },
+    {
+      "batch_size": 1000,
+      "operation": "full_offline_generator",
+      "peak_tracemalloc_bytes": 45812278,
+      "seconds": 26.6377,
+      "threshold_seconds": 60.0,
+      "unique_signatures": 1000
+    },
+    {
+      "entries": 918,
+      "operation": "ten_vocabulary_loads",
+      "seconds": 0.5046,
+      "threshold_seconds": 5.0
+    },
+    {
+      "database_rows": 1000,
+      "operation": "history_search_1000",
+      "seconds": 0.4474,
+      "threshold_seconds": 5.0
+    },
+    {
+      "batch_size": 100,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 457688,
+      "seconds": 1.7727,
+      "threshold_seconds": 8.0,
+      "unique_signatures": 100
+    },
+    {
+      "batch_size": 1000,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 3814176,
+      "seconds": 14.3092,
+      "threshold_seconds": 40.0,
+      "unique_signatures": 1000
+    },
+    {
+      "final_tracemalloc_bytes": 363577,
+      "handle_delta": 0,
+      "handle_delta_limit": 40,
+      "operation": "continuous_12_rounds_x_8",
+      "peak_tracemalloc_bytes": 7718945,
+      "seconds": 4.1837
+    },
+    {
+      "batch_size": 1000,
+      "operation": "full_offline_generator",
+      "peak_tracemalloc_bytes": 45811640,
+      "seconds": 28.9931,
+      "threshold_seconds": 60.0,
+      "unique_signatures": 1000
+    },
+    {
+      "entries": 918,
+      "operation": "ten_vocabulary_loads",
+      "seconds": 0.4973,
+      "threshold_seconds": 5.0
+    },
+    {
+      "database_rows": 1000,
+      "operation": "history_search_1000",
+      "seconds": 0.4559,
+      "threshold_seconds": 5.0
+    },
+    {
+      "batch_size": 100,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 447976,
+      "seconds": 1.9473,
+      "threshold_seconds": 8.0,
+      "unique_signatures": 100
+    },
+    {
+      "batch_size": 1000,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 3814176,
+      "seconds": 15.7607,
+      "threshold_seconds": 40.0,
+      "unique_signatures": 1000
+    },
+    {
+      "final_tracemalloc_bytes": 364331,
+      "handle_delta": 0,
+      "handle_delta_limit": 40,
+      "operation": "continuous_12_rounds_x_8",
+      "peak_tracemalloc_bytes": 7719499,
+      "seconds": 4.0601
+    },
+    {
+      "batch_size": 1000,
+      "operation": "full_offline_generator",
+      "peak_tracemalloc_bytes": 45811551,
+      "seconds": 28.6211,
+      "threshold_seconds": 60.0,
+      "unique_signatures": 1000
+    },
+    {
+      "entries": 918,
+      "operation": "ten_vocabulary_loads",
+      "seconds": 0.6028,
+      "threshold_seconds": 5.0
+    },
+    {
+      "database_rows": 1000,
+      "operation": "history_search_1000",
+      "seconds": 0.4947,
+      "threshold_seconds": 5.0
+    },
+    {
+      "batch_size": 100,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 457688,
+      "seconds": 2.0145,
+      "threshold_seconds": 8.0,
+      "unique_signatures": 100
+    },
+    {
+      "batch_size": 1000,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 3814176,
+      "seconds": 16.9688,
+      "threshold_seconds": 40.0,
+      "unique_signatures": 1000
+    },
+    {
+      "final_tracemalloc_bytes": 362751,
+      "handle_delta": 0,
+      "handle_delta_limit": 40,
+      "operation": "continuous_12_rounds_x_8",
+      "peak_tracemalloc_bytes": 7718146,
+      "seconds": 6.4273
+    },
+    {
+      "batch_size": 1000,
+      "operation": "full_offline_generator",
+      "peak_tracemalloc_bytes": 45811699,
+      "seconds": 42.7209,
+      "threshold_seconds": 60.0,
+      "unique_signatures": 1000
+    },
+    {
+      "entries": 918,
+      "operation": "ten_vocabulary_loads",
+      "seconds": 0.4958,
+      "threshold_seconds": 5.0
+    },
+    {
+      "database_rows": 1000,
+      "operation": "history_search_1000",
+      "seconds": 0.4899,
+      "threshold_seconds": 5.0
+    },
+    {
+      "batch_size": 100,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 447976,
+      "seconds": 1.9042,
+      "threshold_seconds": 8.0,
+      "unique_signatures": 100
+    },
+    {
+      "batch_size": 1000,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 3814176,
+      "seconds": 15.521,
+      "threshold_seconds": 40.0,
+      "unique_signatures": 1000
+    },
+    {
+      "final_tracemalloc_bytes": 364240,
+      "handle_delta": 0,
+      "handle_delta_limit": 40,
+      "operation": "continuous_12_rounds_x_8",
+      "peak_tracemalloc_bytes": 7719499,
+      "seconds": 5.8103
+    },
+    {
+      "batch_size": 1000,
+      "operation": "full_offline_generator",
+      "peak_tracemalloc_bytes": 45811758,
+      "seconds": 34.7669,
+      "threshold_seconds": 60.0,
+      "unique_signatures": 1000
+    },
+    {
+      "entries": 918,
+      "operation": "ten_vocabulary_loads",
+      "seconds": 0.6043,
+      "threshold_seconds": 5.0
+    },
+    {
+      "database_rows": 1000,
+      "operation": "history_search_1000",
+      "seconds": 0.5503,
+      "threshold_seconds": 5.0
+    },
+    {
+      "batch_size": 100,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 447976,
+      "seconds": 2.0821,
+      "threshold_seconds": 8.0,
+      "unique_signatures": 100
+    },
+    {
+      "batch_size": 1000,
+      "operation": "pure_planner",
+      "peak_tracemalloc_bytes": 3814176,
+      "seconds": 18.5564,
+      "threshold_seconds": 40.0,
+      "unique_signatures": 1000
+    }
+  ],
+  "recorded_at": "2026-12-04T11:55:53.640605+00:00"
+}

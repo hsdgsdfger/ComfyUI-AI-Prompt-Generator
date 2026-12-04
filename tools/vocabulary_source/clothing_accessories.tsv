@@ -1,0 +1,209 @@
+t-shirt|T 恤|tops
+long sleeve shirt|长袖衬衫|tops
+button up shirt|系扣衬衫|tops
+dress shirt|正装衬衫|tops
+polo shirt| Polo 衫|tops
+henley shirt|亨利领上衣|tops
+tank top|背心|tops
+camisole|吊带衫|tops
+tube top|抹胸上衣|tops|L1
+halter top|挂脖上衣|tops|L1
+crop top|短款上衣|tops|L1
+turtleneck|高领衫|tops
+mock neck top|半高领上衣|tops
+sweater|毛衣|tops
+cardigan|开衫毛衣|tops
+knit vest|针织背心|tops
+hoodie|连帽卫衣|tops
+sweatshirt|圆领卫衣|tops
+zip up hoodie|拉链连帽衫|tops
+sports jersey|运动球衣|tops
+blouse|女式衬衫|tops
+lace blouse|蕾丝衬衫|tops|L1
+sailor shirt|水手领上衣|tops
+peasant blouse|田园风宽松衬衫|tops
+wrap top|裹身上衣|tops
+corset top|束身上衣|tops|L1
+vest|马甲|tops
+waistcoat|西装马甲|tops
+denim jacket|牛仔外套|outerwear
+leather jacket|皮夹克|outerwear
+bomber jacket|飞行夹克|outerwear
+blazer|西装外套|outerwear
+trench coat|风衣|outerwear
+overcoat|长大衣|outerwear
+wool coat|羊毛大衣|outerwear
+pea coat|双排扣短大衣|outerwear
+duffle coat|牛角扣大衣|outerwear
+parka|派克大衣|outerwear
+raincoat|雨衣|outerwear
+windbreaker|防风夹克|outerwear
+puffer jacket|羽绒服|outerwear
+cape|披风|outerwear
+cloak|斗篷|outerwear
+shawl|披肩|outerwear
+kimono|和服|outerwear
+haori|羽织|outerwear
+yukata|浴衣|outerwear
+cheongsam|旗袍|dresses
+qipao with high collar|高领旗袍|dresses
+hanfu|汉服|dresses
+sari|纱丽|dresses
+jeans|牛仔裤|bottoms
+skinny jeans|紧身牛仔裤|bottoms
+straight leg jeans|直筒牛仔裤|bottoms
+wide leg jeans|阔腿牛仔裤|bottoms
+denim shorts|牛仔短裤|bottoms
+cargo pants|工装裤|bottoms
+chinos|卡其裤|bottoms
+dress pants|西裤|bottoms
+wide leg trousers|阔腿裤|bottoms
+pleated trousers|褶裥长裤|bottoms
+leggings|打底裤|bottoms
+yoga pants|瑜伽裤|bottoms
+track pants|运动长裤|bottoms
+shorts|短裤|bottoms
+bermuda shorts|百慕大短裤|bottoms
+culottes|裙裤|bottoms
+mini skirt|迷你短裙|bottoms|L1
+short skirt|短裙|bottoms|L1
+knee length skirt|及膝裙|bottoms
+midi skirt|中长半身裙|bottoms
+maxi skirt|长半身裙|bottoms
+pleated skirt|百褶裙|bottoms
+pencil skirt|铅笔裙|bottoms
+a line skirt|A 字裙|bottoms
+denim skirt|牛仔裙|bottoms
+wrap skirt|裹身裙|bottoms
+tiered skirt|层叠裙|bottoms
+sarong|纱笼裙|bottoms
+kilt|苏格兰裙|bottoms
+casual dress|休闲连衣裙|dresses
+summer dress|夏日连衣裙|dresses
+sundress|无袖夏日裙|dresses|L1
+maxi dress|长款连衣裙|dresses
+midi dress|中长连衣裙|dresses
+shirt dress|衬衫裙|dresses
+sweater dress|毛衣裙|dresses
+wrap dress|裹身连衣裙|dresses
+a line dress|A 字连衣裙|dresses
+bodycon dress|修身连衣裙|dresses|L1
+slip dress|吊带连衣裙|dresses|L1
+cocktail dress|鸡尾酒会裙|dresses|L1
+evening gown|晚礼服|dresses
+ball gown|舞会蓬裙|dresses
+wedding dress|婚纱|dresses
+mermaid dress|鱼尾裙|dresses
+off shoulder dress|露肩连衣裙|dresses|L1
+backless dress|露背连衣裙|dresses|L1
+lace dress|蕾丝连衣裙|dresses
+floral dress|花卉图案连衣裙|dresses
+polka dot dress|波点连衣裙|dresses
+jumpsuit|连体裤|one_piece
+romper|短款连身衣|one_piece
+overalls|背带裤|one_piece
+dungaree dress|背带裙|one_piece
+business suit|商务套装|one_piece
+pantsuit|裤装套装|one_piece
+skirt suit|裙装套装|one_piece
+tracksuit|运动套装|one_piece
+school uniform|校服|one_piece
+nurse uniform|护士服|one_piece
+chef uniform|厨师服|one_piece
+lab coat|实验白大褂|one_piece
+overalls apron|工作围裙|one_piece
+pajama set|睡衣套装|one_piece
+sneakers|运动鞋|footwear
+running shoes|跑鞋|footwear
+canvas shoes|帆布鞋|footwear
+high top sneakers|高帮运动鞋|footwear
+loafers|乐福鞋|footwear
+oxford shoes|牛津鞋|footwear
+brogues|布洛克鞋|footwear
+ankle boots|及踝短靴|footwear
+chelsea boots|切尔西靴|footwear
+combat boots|军风短靴|footwear
+knee high boots|及膝长靴|footwear
+thigh high boots|过膝长靴|footwear|L1
+riding boots|马靴|footwear
+rain boots|雨靴|footwear
+hiking boots|登山靴|footwear
+sandals|凉鞋|footwear
+flip flops|人字拖|footwear
+ballet flats|芭蕾平底鞋|footwear
+high heels|高跟鞋|footwear|L1
+mary jane shoes|玛丽珍鞋|footwear
+baseball cap|棒球帽|accessories
+beanie|针织帽|accessories
+beret|贝雷帽|accessories
+fedora|软呢帽|accessories
+sun hat|遮阳帽|accessories
+straw hat|草帽|accessories
+wide brim hat|宽檐帽|accessories
+bucket hat|渔夫帽|accessories
+hair ribbon|发带|accessories
+hair clip|发夹|accessories
+headband|头箍|accessories
+flower crown|花冠|accessories
+veil|头纱|accessories
+glasses|眼镜|accessories
+sunglasses|太阳镜|accessories
+round glasses|圆框眼镜|accessories
+goggles|护目镜|accessories
+earrings|耳环|accessories
+stud earrings|耳钉|accessories
+hoop earrings|环形耳环|accessories
+necklace|项链|accessories
+choker|颈链|accessories|L1
+pendant|吊坠|accessories
+bracelet|手链|accessories
+bangle|手镯|accessories
+watch|手表|accessories
+ring|戒指|accessories
+brooch|胸针|accessories
+scarf|围巾|accessories
+silk scarf|丝巾|accessories
+necktie|领带|accessories
+bow tie|领结|accessories
+belt|腰带|accessories
+suspenders|背带|accessories
+gloves|手套|accessories
+leather gloves|皮手套|accessories
+lace gloves|蕾丝手套|accessories|L1
+handbag|手提包|accessories
+backpack|双肩背包|accessories
+shoulder bag|单肩包|accessories
+swimsuit|连体泳装|swimwear|L1
+bikini|比基尼|swimwear|L2
+swim trunks|沙滩泳裤|swimwear|L1
+rash guard|防晒泳衣|swimwear
+sarong wrap|泳装裹裙|swimwear|L1
+lingerie|女式内衣|sleepwear|L2
+lace lingerie|蕾丝内衣|sleepwear|L2
+silk nightgown|丝绸睡裙|sleepwear|L1
+sheer robe|轻薄透视外袍|sleepwear|L2
+sports bra|运动内衣|activewear|L1
+athletic shorts|运动短裤|activewear
+unitard|紧身连衣训练服|activewear|L1
+wet suit|潜水服|activewear
+kimono robe|和式长袍|sleepwear
+tunic top|长罩衫|tops
+rugby shirt|橄榄球衫|tops
+thermal shirt|保暖内衣式上衣|tops
+flannel shirt|法兰绒衬衫|tops
+cropped jacket|短夹克|outerwear
+safari jacket|猎装夹克|outerwear
+quilted jacket|绗缝夹克|outerwear
+capelet|短斗篷|outerwear
+bolero jacket|波莱罗短外套|outerwear
+skater skirt|伞摆短裙|bottoms
+tulle skirt|薄纱半身裙|bottoms
+leather skirt|皮质半身裙|bottoms
+knitted skirt|针织半身裙|bottoms
+column dress|直筒礼服裙|dresses
+tiered dress|层叠连衣裙|dresses
+puff sleeve dress|泡泡袖连衣裙|dresses
+espadrilles|草编鞋|footwear
+slingback heels|露跟高跟鞋|footwear|L1
+knee socks|及膝袜|accessories
+tights|连裤袜|accessories

@@ -1,0 +1,96 @@
+{
+  "comfy_root": "E:\\Game\\ComfyUI-Installs\\Anima模型\\ComfyUI",
+  "python": "3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]",
+  "results": {
+    "output_is_list": {
+      "passed": true,
+      "output": [
+        [
+          "1-a",
+          "1-b",
+          "2-a",
+          "2-b"
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "downstream_loop": {
+      "passed": true,
+      "calls": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ]
+      ]
+    },
+    "input_is_list": {
+      "passed": true,
+      "calls": [
+        [
+          2
+        ]
+      ]
+    },
+    "hidden_inputs": {
+      "passed": true,
+      "input_data": {
+        "prompt": [
+          {}
+        ],
+        "extra_pnginfo": [
+          {
+            "workflow": {
+              "id": "wf"
+            }
+          }
+        ],
+        "unique_id": [
+          "hidden-node"
+        ]
+      }
+    },
+    "is_changed": {
+      "passed": true,
+      "fixed": [
+        "fixed:7"
+      ],
+      "random": [
+        [
+          1796373991248830400
+        ],
+        [
+          1796373991250086500
+        ]
+      ]
+    },
+    "web_extension": {
+      "passed": true,
+      "registered_directories": [
+        "probe_node"
+      ]
+    },
+    "native_save_image": {
+      "passed": true,
+      "per_file_independent_metadata": false,
+      "files": [
+        {
+          "file": "probe_00001_.png",
+          "workflow": "{\"id\": \"wf\"}",
+          "prompt_generator_data": "[{\"item_id\": \"a\"}, {\"item_id\": \"b\"}]"
+        },
+        {
+          "file": "probe_00002_.png",
+          "workflow": "{\"id\": \"wf\"}",
+          "prompt_generator_data": "[{\"item_id\": \"a\"}, {\"item_id\": \"b\"}]"
+        }
+      ],
+      "limitation": "v0.47.0 SaveImage 在同一 [B,H,W,C] 调用内复用同一 extra_pnginfo；上游普通输出不能动态改写下游隐藏输入。"
+    }
+  },
+  "all_interface_probes_passed": true
+}

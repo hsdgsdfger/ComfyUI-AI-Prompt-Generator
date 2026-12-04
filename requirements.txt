@@ -1,0 +1,2 @@
+# 核心仅使用 Python 标准库与 ComfyUI 已有的 aiohttp、numpy、Pillow、torch。
+# 不安装或升级 torch/numpy，不引入独立后台服务或本地 NLP 模型。

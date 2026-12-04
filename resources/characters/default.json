@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "characters": [
+    {
+      "character_id": "char_generic",
+      "name": "通用角色",
+      "aliases": [],
+      "description": "不预设年龄与身份特征，由用户配置和生成规则补全。",
+      "identity_description": "",
+      "adult_status": "unspecified",
+      "age": null,
+      "appearance": {},
+      "signature_clothing": [],
+      "accessories": [],
+      "distinguishing_features": [],
+      "identity_locked_features": [],
+      "variable_features": ["clothing", "pose", "expression", "scene", "style"],
+      "lora": {"name": "", "suggested_weight": 1.0, "inline_enabled": false},
+      "positive_terms": [],
+      "negative_terms": [],
+      "exclusive_vocabulary_ids": [],
+      "exclusions": [],
+      "relationships": [],
+      "version": "1.0.0",
+      "revision": 1,
+      "created_at": "2026-12-04T00:00:00Z",
+      "updated_at": "2026-12-04T00:00:00Z"
+    },
+    {
+      "character_id": "char_lan_example",
+      "name": "林岚（示例成年角色）",
+      "aliases": ["Lan"],
+      "description": "用于验证身份锁定的原创成年角色模板，可复制后修改。",
+      "identity_description": "沉着的成年旅行摄影师",
+      "adult_status": "adult",
+      "age": 28,
+      "appearance": {"hair": "black bob cut", "eyes": "amber eyes", "feature": "small mole below left eye"},
+      "signature_clothing": ["dark green field jacket"],
+      "accessories": ["brass camera strap"],
+      "distinguishing_features": ["small mole below left eye"],
+      "identity_locked_features": [
+        {"slot": "hair", "text": "black bob cut", "zh": "黑色波波头", "category": "character"},
+        {"slot": "eyes", "text": "amber eyes", "zh": "琥珀色眼睛", "category": "character"},
+        {"slot": "distinguishing_feature", "text": "small mole below left eye", "zh": "左眼下的小痣", "category": "character"}
+      ],
+      "variable_features": ["clothing", "pose", "expression", "scene", "style"],
+      "lora": {"name": "lan_character_reference", "suggested_weight": 0.8, "inline_enabled": false},
+      "positive_terms": [],
+      "negative_terms": ["changing hair color", "changing eye color"],
+      "exclusive_vocabulary_ids": [],
+      "exclusions": [],
+      "relationships": [],
+      "version": "1.0.0",
+      "revision": 1,
+      "created_at": "2026-12-04T00:00:00Z",
+      "updated_at": "2026-12-04T00:00:00Z"
+    }
+  ]
+}

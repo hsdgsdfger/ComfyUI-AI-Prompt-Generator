@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "levels": ["L0", "L1", "L2", "L3"],
+  "patterns": {
+    "L1": ["off[- ]shoulder", "backless", "mini skirt", "short skirt", "crop top", "tube top", "halter top", "bodycon", "cocktail dress", "sensual atmosphere"],
+    "L2": ["lingerie", "bikini", "swimsuit", "sheer robe", "transparent clothing", "high[- ]exposure"],
+    "L3": ["adult artistic nude", "non-sexual life drawing", "artistic nudity"]
+  },
+  "always_blocked_patterns": ["explicit sexual activity", "sexual violence", "non consensual content", "coercion", "incest theme", "bestiality", "underage adult content"],
+  "minor_markers": ["child", "childlike", "underage", "minor", "未成年", "儿童", "幼童"],
+  "combination_rules": [
+    {"level": "L2", "all": ["sheer", "lingerie"], "rule_id": "sheer_with_lingerie"},
+    {"level": "L2", "all": ["bikini", "sensual"], "rule_id": "bikini_sensual_combination"},
+    {"level": "L3", "all": ["artistic nudity", "adult"], "rule_id": "adult_artistic_nudity"}
+  ],
+  "level_negative_terms": {
+    "L0": ["suggestive framing", "sexualized pose", "lingerie focus", "adult nudity"],
+    "L1": ["lingerie focus", "adult nudity", "explicit sexual activity"],
+    "L2": ["adult nudity", "explicit sexual activity", "minor presenting character"],
+    "L3": ["explicit sexual activity", "minor presenting character", "underage adult content", "non consensual content"]
+  }
+}

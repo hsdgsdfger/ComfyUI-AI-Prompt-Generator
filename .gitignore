@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 用户数据与运行时产物（绝不入库）
+data/
+user/
+output/
+temp/
+backups/
+backup/*.zip
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.log
+# 验收证据日志需要入库
+!resources/reports/*.log
+config/providers.json
+secrets.json
+credentials.json
+.env
+
+# 构建与发布产物
+release/
+dist/
+build/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

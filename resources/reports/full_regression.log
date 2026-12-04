@@ -1,0 +1,201 @@
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\prompt_generator_tests_p7_84wxd
+E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\.venv\Lib\site-packages\torch\cuda\__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp7d0p53qb
+test_atomic_replace_permission_retry (tests.test_stage01.Stage01Tests.test_atomic_replace_permission_retry) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp4acphu4n
+test_data_directories_and_utf8_json (tests.test_stage01.Stage01Tests.test_data_directories_and_utf8_json) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpyqw0mbde
+test_database_migration_idempotent_and_health (tests.test_stage01.Stage01Tests.test_database_migration_idempotent_and_health) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpjy0tc48k
+test_prompt_schema_and_unknown_version (tests.test_stage01.Stage01Tests.test_prompt_schema_and_unknown_version) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp8_pd1a_0
+test_resource_path_boundary (tests.test_stage01.Stage01Tests.test_resource_path_boundary) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmptmxfuuyv
+test_sessions_are_isolated_and_cancellation_scoped (tests.test_stage01.Stage01Tests.test_sessions_are_isolated_and_cancellation_scoped) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpluyugyf_
+test_anima_parenthesized_weights (tests.test_stage02.Stage02Tests.test_anima_parenthesized_weights) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpb2slsegd
+test_default_vocabulary_quality_and_minima (tests.test_stage02.Stage02Tests.test_default_vocabulary_quality_and_minima) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmphm9hv10g
+test_deleted_default_term_does_not_resurrect (tests.test_stage02.Stage02Tests.test_deleted_default_term_does_not_resurrect) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpnrs3qg72
+test_external_adapter_configuration_is_used (tests.test_stage02.Stage02Tests.test_external_adapter_configuration_is_used) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpespcx6q9
+test_import_preview_then_explicit_commit (tests.test_stage02.Stage02Tests.test_import_preview_then_explicit_commit) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp3x29aoir
+test_krea_natural_weights_and_negative_avoidance (tests.test_stage02.Stage02Tests.test_krea_natural_weights_and_negative_avoidance) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpn9_sb1hy
+test_moss_structured_separator_and_lock_conflict (tests.test_stage02.Stage02Tests.test_moss_structured_separator_and_lock_conflict) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpq24yze6v
+test_node_list_and_index_outputs (tests.test_stage02.Stage02Tests.test_node_list_and_index_outputs) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpk50evomz
+test_offline_batch_generation_and_reproducibility (tests.test_stage02.Stage02Tests.test_offline_batch_generation_and_reproducibility) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpye8cuds7
+test_seed_derivation_stable_and_distinct (tests.test_stage02.Stage02Tests.test_seed_derivation_stable_and_distinct) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpz6z0bltr
+test_character_identity_and_lora_not_inline_by_default (tests.test_stage03.Stage03Tests.test_character_identity_and_lora_not_inline_by_default) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpf_67rtoh
+test_character_optimistic_revision (tests.test_stage03.Stage03Tests.test_character_optimistic_revision) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpkufhirv5
+test_default_characters_and_unknown_age (tests.test_stage03.Stage03Tests.test_default_characters_and_unknown_age) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpq77jjrr8
+test_inline_lora_requires_explicit_switch_and_adapter_support (tests.test_stage03.Stage03Tests.test_inline_lora_requires_explicit_switch_and_adapter_support) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpqk81npv9
+test_missing_preset_reference_is_explicit (tests.test_stage03.Stage03Tests.test_missing_preset_reference_is_explicit) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpx4dkhb_p
+test_multi_character_generation_keeps_independent_clothing (tests.test_stage03.Stage03Tests.test_multi_character_generation_keeps_independent_clothing) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp1l_85rmx
+test_multi_character_spatial_and_attribute_boundaries (tests.test_stage03.Stage03Tests.test_multi_character_spatial_and_attribute_boundaries) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpjgx8edkj
+test_priority_and_character_lock_conflict (tests.test_stage03.Stage03Tests.test_priority_and_character_lock_conflict) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp6ry5zjh5
+test_user_lock_beats_random_and_ai (tests.test_stage03.Stage03Tests.test_user_lock_beats_random_and_ai) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmptbkeixs7
+test_batch_diversity_for_required_sizes (tests.test_stage04.Stage04Tests.test_batch_diversity_for_required_sizes) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpfyj78hx3
+test_cancellation_checkpoint (tests.test_stage04.Stage04Tests.test_cancellation_checkpoint) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpulyin5_m
+test_generator_consumes_structured_spatial_plan (tests.test_stage04.Stage04Tests.test_generator_consumes_structured_spatial_plan) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp54wwl7d1
+test_na_dimensions_do_not_count_as_matches (tests.test_stage04.Stage04Tests.test_na_dimensions_do_not_count_as_matches) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpza11pp7x
+test_one_thousand_scene_compatibility_cases (tests.test_stage04.Stage04Tests.test_one_thousand_scene_compatibility_cases) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp3vswyfxk
+test_planning_is_deterministic_and_history_aware (tests.test_stage04.Stage04Tests.test_planning_is_deterministic_and_history_aware) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpyc7b7msh
+test_resource_counts_and_unique_pose_structures (tests.test_stage04.Stage04Tests.test_resource_counts_and_unique_pose_structures) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpg2he_mmc
+test_scene_hard_soft_and_creative_exception (tests.test_stage04.Stage04Tests.test_scene_hard_soft_and_creative_exception) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpw723f6dk
+test_batch_ratio_and_fixed_seed_reproduce_final_levels (tests.test_stage05.Stage05Tests.test_batch_ratio_and_fixed_seed_reproduce_final_levels) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpav020cbc
+test_custom_exclusions_reach_negative_output (tests.test_stage05.Stage05Tests.test_custom_exclusions_reach_negative_output) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmprfcjnrzz
+test_invalid_ratio_is_rejected (tests.test_stage05.Stage05Tests.test_invalid_ratio_is_rejected) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpo8eaz6e5
+test_l3_nonexplicit_candidates_and_minor_downgrade (tests.test_stage05.Stage05Tests.test_l3_nonexplicit_candidates_and_minor_downgrade) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmppg_54bts
+test_largest_remainder_allocation_is_exact_and_deterministic (tests.test_stage05.Stage05Tests.test_largest_remainder_allocation_is_exact_and_deterministic) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmphklr308o
+test_locked_high_level_conflict_is_blocked_not_rewritten (tests.test_stage05.Stage05Tests.test_locked_high_level_conflict_is_blocked_not_rewritten) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpltxv1r6o
+test_minor_and_unspecified_age_rules (tests.test_stage05.Stage05Tests.test_minor_and_unspecified_age_rules) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp5dct9i_6
+test_negative_exclusion_does_not_raise_positive_level (tests.test_stage05.Stage05Tests.test_negative_exclusion_does_not_raise_positive_level) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpt44e0iyq
+test_user_text_is_checked_after_adapter_and_repaired (tests.test_stage05.Stage05Tests.test_user_text_is_checked_after_adapter_and_repaired) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpow2mca18
+test_category_lock_survives_other_category_regeneration (tests.test_stage06.Stage06Tests.test_category_lock_survives_other_category_regeneration) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpi0atjoo6
+test_character_lock_rejects_attribute_change (tests.test_stage06.Stage06Tests.test_character_lock_rejects_attribute_change) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp5o_dwz2u
+test_persist_restore_and_transition_audit (tests.test_stage06.Stage06Tests.test_persist_restore_and_transition_audit) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp6kc7spsc
+test_segment_and_item_locks_are_enforced (tests.test_stage06.Stage06Tests.test_segment_and_item_locks_are_enforced) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpl9w_7owd
+test_single_item_regeneration_does_not_touch_siblings (tests.test_stage06.Stage06Tests.test_single_item_regeneration_does_not_touch_siblings) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpmvg9qgcp
+test_stale_revision_never_silently_overwrites (tests.test_stage06.Stage06Tests.test_stale_revision_never_silently_overwrites) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpl2ibp88q
+test_validation_failure_and_archive_rules (tests.test_stage06.Stage06Tests.test_validation_failure_and_archive_rules) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpitkq6oky
+test_workflow_and_instance_isolation (tests.test_stage06.Stage06Tests.test_workflow_and_instance_isolation) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpozlfspu2
+test_compression_preserves_locks_diff_and_restore (tests.test_stage07.Stage07Tests.test_compression_preserves_locks_diff_and_restore) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpbssoqh_3
+test_duplicate_cleanup_and_second_validation (tests.test_stage07.Stage07Tests.test_duplicate_cleanup_and_second_validation) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpkidn2ueo
+test_main_pipeline_runs_validator (tests.test_stage07.Stage07Tests.test_main_pipeline_runs_validator) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpm4m2vpa8
+test_model_format_is_repaired_by_adapter (tests.test_stage07.Stage07Tests.test_model_format_is_repaired_by_adapter) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmph3rk_q66
+test_offline_free_english_is_explicitly_untranslated (tests.test_stage07.Stage07Tests.test_offline_free_english_is_explicitly_untranslated) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpmdo_gg0k
+test_positive_negative_conflict_resolution_and_double_lock (tests.test_stage07.Stage07Tests.test_positive_negative_conflict_resolution_and_double_lock) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmps38tvgw9
+test_scene_incompatible_clothing_is_removed (tests.test_stage07.Stage07Tests.test_scene_incompatible_clothing_is_removed) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpks81v6x2
+test_disabled_provider_and_required_failure (tests.test_stage08.Stage08Tests.test_disabled_provider_and_required_failure) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp19fw4gp_
+test_dpapi_config_never_stores_plaintext_key (tests.test_stage08.Stage08Tests.test_dpapi_config_never_stores_plaintext_key) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpvulm3v1a
+test_fenced_json_and_noncritical_defaults (tests.test_stage08.Stage08Tests.test_fenced_json_and_noncritical_defaults) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp4zj5n1ht
+test_locked_tamper_falls_back_without_modification (tests.test_stage08.Stage08Tests.test_locked_tamper_falls_back_without_modification) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpydgasqs8
+test_real_http_retry_and_timeout_fallback (tests.test_stage08.Stage08Tests.test_real_http_retry_and_timeout_fallback) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpiyygp1_s
+test_real_http_structured_ai_and_lock_preservation (tests.test_stage08.Stage08Tests.test_real_http_structured_ai_and_lock_preservation) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpv15dqsqa
+test_batch_record_search_and_filter (tests.test_stage09.Stage09Tests.test_batch_record_search_and_filter) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpu5gg45yr
+test_delete_requires_confirmation (tests.test_stage09.Stage09Tests.test_delete_requires_confirmation) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpgbzpefs6
+test_export_redaction_import_preview_and_commit (tests.test_stage09.Stage09Tests.test_export_redaction_import_preview_and_commit) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp32taahoe
+test_main_node_auto_saves_and_all_list_ports_align (tests.test_stage09.Stage09Tests.test_main_node_auto_saves_and_all_list_ports_align) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpo49q4wj2
+test_pose_memory_isolated_and_used_by_planner (tests.test_stage09.Stage09Tests.test_pose_memory_isolated_and_used_by_planner) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpmn032_t_
+test_reuse_has_new_stable_ids_and_preserves_source (tests.test_stage09.Stage09Tests.test_reuse_has_new_stable_ids_and_preserves_source) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp1m1f2d37
+test_update_overwrites_single_record_and_checks_revision (tests.test_stage09.Stage09Tests.test_update_overwrites_single_record_and_checks_revision) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp3a05waus
+test_expanded_image_list_identity_and_per_item_json (tests.test_stage10.Stage10Tests.test_expanded_image_list_identity_and_per_item_json) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpy1rpn_1d
+test_mismatch_duplicate_missing_and_batch_conflict_fail (tests.test_stage10.Stage10Tests.test_mismatch_duplicate_missing_and_batch_conflict_fail) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpqp0r1l14
+test_real_comfyui_native_save_image_array_roundtrip (tests.test_stage10.Stage10Tests.test_real_comfyui_native_save_image_array_roundtrip) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp2jcg0tf1
+test_single_batch_tensor_identity_alignment_and_redaction (tests.test_stage10.Stage10Tests.test_single_batch_tensor_identity_alignment_and_redaction) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpxzxx830a
+test_single_subset_item_keeps_original_item_index (tests.test_stage10.Stage10Tests.test_single_subset_item_keeps_original_item_index) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpfuoz03bg
+test_generate_editor_history_status_and_provider_routes (tests.test_stage11.Stage11APITests.test_generate_editor_history_status_and_provider_routes) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpmhcd6hiz
+test_version_negotiation_and_health (tests.test_stage11.Stage11APITests.test_version_negotiation_and_health) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmppwo2r6fb
+test_vocabulary_resources_and_import_routes (tests.test_stage11.Stage11APITests.test_vocabulary_resources_and_import_routes) ... WARNING:asyncio:Executing <Task pending name='Task-41' coro=<RequestHandler.start() running at E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\.venv\Lib\site-packages\aiohttp\web_protocol.py:632> wait_for=<Future pending cb=[Task.task_wakeup()] created at E:\Game\ComfyUI-Installs\Anima模型\standalone-env\Lib\asyncio\base_events.py:459> created at E:\Game\ComfyUI-Installs\Anima模型\ComfyUI\.venv\Lib\site-packages\aiohttp\web_protocol.py:381> took 0.101 seconds
+ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpnrjrlrgz
+test_explicit_draft_restore_through_main_node (tests.test_stage11.Stage11DataAndStateTests.test_explicit_draft_restore_through_main_node) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp5rxr536s
+test_frontend_has_real_management_views (tests.test_stage11.Stage11DataAndStateTests.test_frontend_has_real_management_views) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp7oo6k1s9
+test_logging_export_and_unconnected_monitor (tests.test_stage11.Stage11DataAndStateTests.test_logging_export_and_unconnected_monitor) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp8kjvsix7
+test_real_backup_verify_delete_restore (tests.test_stage11.Stage11DataAndStateTests.test_real_backup_verify_delete_restore) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpd_yiwlxj
+test_cancellation_is_scoped_and_keeps_partial_results (tests.test_stage12.Stage12Tests.test_cancellation_is_scoped_and_keeps_partial_results) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpfy2_jw_j
+test_concurrent_database_writes_and_transaction_rollback (tests.test_stage12.Stage12Tests.test_concurrent_database_writes_and_transaction_rollback) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpm3akwcc7
+test_concurrent_workflows_nodes_and_sequential_execution (tests.test_stage12.Stage12Tests.test_concurrent_workflows_nodes_and_sequential_execution) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpdrgvp0yx
+test_continuous_rounds_memory_and_file_handles (tests.test_stage12.Stage12Tests.test_continuous_rounds_memory_and_file_handles) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpzxe1hh1k
+test_corrupt_backup_disk_full_and_future_schema (tests.test_stage12.Stage12Tests.test_corrupt_backup_disk_full_and_future_schema) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp3nlwxt_3
+test_full_generator_1000_benchmark (tests.test_stage12.Stage12Tests.test_full_generator_1000_benchmark) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpo2bvxgh0
+test_item_failure_retains_completed_items_and_records_failure (tests.test_stage12.Stage12Tests.test_item_failure_retains_completed_items_and_records_failure) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpn885utdf
+test_large_vocabulary_and_1000_history_search (tests.test_stage12.Stage12Tests.test_large_vocabulary_and_1000_history_search) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp1tjnluwk
+test_localization_and_delayed_response_guard (tests.test_stage12.Stage12Tests.test_localization_and_delayed_response_guard) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpwcpmpzp7
+test_log_rotation_retention_and_json_depth_limit (tests.test_stage12.Stage12Tests.test_log_rotation_retention_and_json_depth_limit) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmp_l6aqt8h
+test_planner_100_and_1000_benchmark (tests.test_stage12.Stage12Tests.test_planner_100_and_1000_benchmark) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpn2lgn0g_
+test_preview_restore_digest_and_parameter_change (tests.test_stage12.Stage12Tests.test_preview_restore_digest_and_parameter_change) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpa9xbfv1f
+test_provider_profiles_real_connection_and_backup_secret_exclusion (tests.test_stage12.Stage12Tests.test_provider_profiles_real_connection_and_backup_secret_exclusion) ... ok
+[ComfyUI AI Prompt Generator] 数据目录：C:\Users\Firefly\AppData\Local\Temp\tmpfr_pia1b
+test_two_clients_concurrent_edit_and_history_update (tests.test_stage12.Stage12Tests.test_two_clients_concurrent_edit_and_history_update) ... ok
+
+----------------------------------------------------------------------
+Ran 96 tests in 110.689s
+
+OK

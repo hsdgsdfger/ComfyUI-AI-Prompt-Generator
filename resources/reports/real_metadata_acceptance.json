@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "measured_at": "2026-12-04T11:53:43.686309+00:00",
+  "base_url": "http://127.0.0.1:8189",
+  "comfyui_version": "0.47.0",
+  "diffusion_model_executed": false,
+  "cases": [
+    {
+      "name": "single",
+      "prompt_id": "0dcafda8-d7a3-4906-923c-bceb6209e147",
+      "status": "passed",
+      "png_count": 1,
+      "independent_item_ids": true,
+      "native_fields_preserved": true,
+      "items": [
+        {
+          "file": "single_00005_.png",
+          "item_id": "item_c22708d8-0bfd-4247-89cb-fbb4f9d02e99",
+          "batch_id": "batch_07f741ac-0bd9-4c73-9955-2ed370a98736",
+          "item_index": 0,
+          "positive_prompt_en": "airship deck, contrapposto with right hip settled with arms open in a presenting gesture, looking_upward, wide shot, high angle view, cloudy sky, wooden beam, twin tails, auburn hair, hazel eyes, surprised expression, tunic top, straight leg jeans, firelight, cel shaded",
+          "current_item_payload": true
+        }
+      ]
+    },
+    {
+      "name": "expanded_list",
+      "prompt_id": "e5d0319c-f317-4b0d-bedd-e1416ee1cb4d",
+      "status": "passed",
+      "png_count": 2,
+      "independent_item_ids": true,
+      "native_fields_preserved": true,
+      "items": [
+        {
+          "file": "expanded_00009_.png",
+          "item_id": "item_00463dc2-15a7-4ccb-9415-6430c030bee5",
+          "batch_id": "batch_ff1d57b4-1e80-44eb-b02d-8a0aff983938",
+          "item_index": 0,
+          "positive_prompt_en": "spring picnic lawn, sitting upright on a chair with arms open in a presenting gesture, looking_upward, wide shot, low angle view, cloudy sky, lotus flower, ponytail, ginger hair, amber eyes, annoyed expression, long sleeve shirt, shorts, dappled sunlight, analog film look",
+          "current_item_payload": true
+        },
+        {
+          "file": "expanded_00010_.png",
+          "item_id": "item_6bbcaced-0dc5-4c2a-b830-f0d6933fd34f",
+          "batch_id": "batch_ff1d57b4-1e80-44eb-b02d-8a0aff983938",
+          "item_index": 1,
+          "positive_prompt_en": "autumn maple path, sitting with knees drawn up with one hand on hip, looking_into_distance, full body shot, back view, cloudy sky, tall grass, hair bun, auburn hair, hooded eyes, worried expression, tunic top, leggings, bioluminescent glow, retrofuturism",
+          "current_item_payload": true
+        }
+      ]
+    },
+    {
+      "name": "native_tensor_batch",
+      "prompt_id": "1c543b0a-359f-412a-883e-b6cae8225e94",
+      "status": "passed",
+      "png_count": 2,
+      "native_batch_array_roundtrip": true,
+      "native_per_image_independence": false,
+      "items": [
+        {
+          "file": "native_batch_00009_.png",
+          "batch_manifest_count": 2,
+          "item_indexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "file": "native_batch_00010_.png",
+          "batch_manifest_count": 2,
+          "item_indexes": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mismatch_rejected",
+      "prompt_id": "18d8f94b-3673-4f57-a7dd-fca672294fec",
+      "expected_error_passed": true,
+      "status": "error"
+    },
+    {
+      "name": "parallel_a",
+      "prompt_id": "f2d74d98-3c9d-432c-a444-5a7d7dd300a2",
+      "status": "passed",
+      "png_count": 2,
+      "independent_item_ids": true,
+      "native_fields_preserved": true,
+      "items": [
+        {
+          "file": "parallel_a_00007_.png",
+          "item_id": "item_7cadd0bf-4c53-46ac-8dbf-dc52cd19e5da",
+          "batch_id": "batch_e4f50b76-e9fd-4239-a9fc-67d4e99290c8",
+          "item_index": 0,
+          "positive_prompt_en": "neon alley, standing tall with relaxed arms, looking_at_camera, wide shot, high angle view, wet ground, bicycle rack, hair over one eye, red hair, downturned eyes, surprised expression, henley shirt, bermuda shorts, cinematic lighting, fashion photography",
+          "current_item_payload": true
+        },
+        {
+          "file": "parallel_a_00008_.png",
+          "item_id": "item_940358e7-7ae6-47af-a455-733af9324ee3",
+          "batch_id": "batch_e4f50b76-e9fd-4239-a9fc-67d4e99290c8",
+          "item_index": 1,
+          "positive_prompt_en": "modern kitchen, bending forward from the hips with one hand on hip, looking_into_distance, full body shot, side view, clear sky, candle lantern, single braid, ginger hair, black eyes, neutral expression, camisole, sarong, high key lighting, ukiyo e",
+          "current_item_payload": true
+        }
+      ]
+    },
+    {
+      "name": "parallel_b",
+      "prompt_id": "cbd76c1b-94a3-43c6-9aef-f6f3a879fa57",
+      "status": "passed",
+      "png_count": 2,
+      "independent_item_ids": true,
+      "native_fields_preserved": true,
+      "items": [
+        {
+          "file": "parallel_b_00007_.png",
+          "item_id": "item_701c8d8b-c50e-4da4-8b81-b1fb75639a84",
+          "batch_id": "batch_3cfbc19f-2c20-4430-a183-3200c6a1396e",
+          "item_index": 0,
+          "positive_prompt_en": "bookstore cafe, sitting on an edge with feet dangling with arms open in a presenting gesture, looking_upward, wide shot, low angle view, clear sky, old town arch, braided hair, red hair, thick eyebrows, open mouth smile, mock neck top, sarong, dappled sunlight, retrofuturism",
+          "current_item_payload": true
+        },
+        {
+          "file": "parallel_b_00008_.png",
+          "item_id": "item_221fd3c6-788d-4e63-81ff-8261de9493e6",
+          "batch_id": "batch_3cfbc19f-2c20-4430-a183-3200c6a1396e",
+          "item_index": 1,
+          "positive_prompt_en": "sunflower field, standing in three-quarter pose with one arm reaching forward, looking_forward, full body shot, back view, cloudy sky, moss covered rock, twin tails, multicolored hair, upturned eyes, angry expression, flannel shirt, dress pants, backlighting, steampunk aesthetic",
+          "current_item_payload": true
+        }
+      ]
+    }
+  ],
+  "parallel_batch_isolation": true,
+  "status": "passed"
+}
