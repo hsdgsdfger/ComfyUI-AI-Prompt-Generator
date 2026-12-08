@@ -20,8 +20,46 @@ from ..core.planner import BatchPlanner
 from ..poses.signature import PoseLibrary, PoseSignature
 from ..scenes.context import SceneContext, SceneLibrary
 from ..version import CORE_ALGORITHM_VERSION, GENERATION_PLAN_SCHEMA_VERSION, PLUGIN_VERSION, PROMPT_DATA_SCHEMA_VERSION
+from ..vocabulary.catalog import CatalogRepository
 from ..vocabulary.repository import VocabularyRepository
 from ..validation.validator import PromptValidator
+
+_WILDCARD_GROUP = re.compile(r"\{([^{}]+)\}")
+_WEIGHTED_OPTION = re.compile(r"^\s*(\d+(?:\.\d+)?)::(.*)$", re.DOTALL)
+
+
+def expand_wildcards(text: str, rng: random.Random, max_passes: int = 32) -> str:
+    """确定性展开 `{a|b|c}` 及 `{2::rare|common}` 嵌套通配语法。"""
+    current = str(text)
+    for _ in range(max_passes):
+        changed = False
+
+        def replace_group(match: re.Match) -> str:
+            nonlocal changed
+            body = match.group(1)
+            if "|" not in body:
+                return match.group(0)
+            changed = True
+            choices = body.split("|")
+            weights: list[float] = []
+            values: list[str] = []
+            for option in choices:
+                weighted = _WEIGHTED_OPTION.match(option)
+                if weighted:
+                    weights.append(max(0.0, float(weighted.group(1))))
+                    values.append(weighted.group(2))
+                else:
+                    weights.append(1.0)
+                    values.append(option)
+            if sum(weights) <= 0:
+                return rng.choice(values)
+            return rng.choices(values, weights=weights, k=1)[0]
+
+        updated = _WILDCARD_GROUP.sub(replace_group, current)
+        current = updated
+        if not changed:
+            break
+    return current
 
 
 class BasicGenerator:
@@ -196,11 +234,26 @@ class BasicGenerator:
                     segment["character_id"] = primary["character_id"] if output_category in {"character", "clothing", "pose"} else None
                     positive.append(segment)
                     selected[output_category] = entry
+            if settings.get("random_artist"):
+                artist_item = CatalogRepository().random_item("artist", rng=rng)
+                if artist_item:
+                    positive.append({
+                        "id": artist_item["id"],
+                        "text": artist_item["tags"],
+                        "zh": f"画师：{artist_item['name']}",
+                        "category": "style",
+                        "slot": "artist",
+                        "weight": float(settings.get("category_weights", {}).get("style", 1.0)),
+                        "source": "random",
+                        "locked": False,
+                        "content_level": "L0",
+                    })
             if settings.get("custom_description"):
-                custom_text = str(settings["custom_description"])
-                custom_translated = not bool(re.search(r"[A-Za-z]", custom_text)) or bool(settings.get("ai_translation_completed"))
-                custom_zh = custom_text if custom_translated else f"未启用 AI，自定义文本未翻译：{custom_text}"
-                positive.append({"id": "user_custom_description", "text": custom_text, "zh": custom_zh, "category": "custom", "slot": "custom_description", "weight": 1.0, "source": "user_specified", "locked": False, "content_level": "L0", "translated": custom_translated, "translation_status": "translated" if custom_translated else "ai_disabled_untranslated"})
+                custom_text = expand_wildcards(str(settings["custom_description"]), rng).strip()
+                if custom_text:
+                    custom_translated = not bool(re.search(r"[A-Za-z]", custom_text)) or bool(settings.get("ai_translation_completed"))
+                    custom_zh = custom_text if custom_translated else f"未启用 AI，自定义文本未翻译：{custom_text}"
+                    positive.append({"id": "user_custom_description", "text": custom_text, "zh": custom_zh, "category": "custom", "slot": "custom_description", "weight": 1.0, "source": "user_specified", "locked": False, "content_level": "L0", "translated": custom_translated, "translation_status": "translated" if custom_translated else "ai_disabled_untranslated"})
             if target_level and target_level != "L0" and not any(segment.get("content_level") == target_level for segment in positive):
                 exact_candidates = [entry for entry in self.vocabulary.entries(include_disabled=False) if entry.get("content_level") == target_level and entry.get("category") != "negative" and entry.get("review_status") == "approved" and not entry.get("blacklisted")]
                 if exact_candidates:

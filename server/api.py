@@ -27,6 +27,7 @@ from ..storage.json_io import atomic_write_json, read_json
 from ..storage.resource_repository import RevisionConflictError
 from ..validation.validator import PromptValidator
 from ..version import API_VERSION, PLUGIN_VERSION, SUPPORTED_API_MAJOR
+from ..vocabulary.catalog import CatalogRepository
 from ..vocabulary.repository import VocabularyRepository
 from .runtime import get_runtime
 
@@ -590,6 +591,44 @@ async def data_repair_handler(request: web.Request) -> web.Response:
     return web.json_response(DataManager(get_runtime().data_root, get_runtime().database).repair(body.get("confirmed", False)))
 
 
+@endpoint
+async def catalog_meta_handler(request: web.Request) -> web.Response:
+    return web.json_response(await asyncio.to_thread(CatalogRepository().meta))
+
+
+@endpoint
+async def catalog_query_handler(request: web.Request) -> web.Response:
+    category = request.query.get("category", "")
+    query = request.query.get("query", "")
+    limit = int(request.query.get("limit", 60))
+    offset = int(request.query.get("offset", 0))
+    result = await asyncio.to_thread(CatalogRepository().query, category, query, limit, offset)
+    return web.json_response(result)
+
+
+@endpoint
+async def catalog_random_handler(request: web.Request) -> web.Response:
+    category = request.query.get("category", "")
+    query = request.query.get("query", "")
+    item = await asyncio.to_thread(CatalogRepository().random_item, category, query)
+    if item is None:
+        raise KeyError("当前筛选条件下没有可抽取的素材")
+    return web.json_response({"item": item})
+
+
+@endpoint
+async def catalog_import_character_handler(request: web.Request) -> web.Response:
+    body = await read_json_body(request)
+    item_id = body.get("item_id", "")
+    if not item_id:
+        raise ValueError("缺少 item_id")
+    template = await asyncio.to_thread(CatalogRepository().build_character_template, item_id)
+    service = CharacterService(get_runtime().data_root)
+    existing = service.repository.get(template["character_id"])
+    saved = service.save(template, expected_revision=existing.get("revision") if existing else None)
+    return web.json_response({"item": saved})
+
+
 def add_routes(router) -> None:
     def bind(method: str, path: str, handler) -> None:
         if hasattr(router, "add_route"):
@@ -622,6 +661,8 @@ def add_routes(router) -> None:
         ("GET", "/data/backups"): data_backups_handler, ("POST", "/data/backup"): data_backup_handler,
         ("POST", "/data/verify"): data_verify_handler, ("POST", "/data/restore"): data_restore_handler,
         ("POST", "/data/repair"): data_repair_handler,
+        ("GET", "/catalog/meta"): catalog_meta_handler, ("GET", "/catalog"): catalog_query_handler,
+        ("GET", "/catalog/random"): catalog_random_handler, ("POST", "/catalog/import_character"): catalog_import_character_handler,
     }
     for (method, path), handler in routes.items():
         bind(method, path, handler)

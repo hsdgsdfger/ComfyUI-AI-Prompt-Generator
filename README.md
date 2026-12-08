@@ -15,7 +15,7 @@
 
 1. 将本目录完整复制到 `ComfyUI/custom_nodes/ComfyUI-AI-Prompt-Generator`。不要只复制 `nodes/` 或 `web/`，`resources/`、`config/`、`schemas/`、`locales/` 和 `server/` 都必须保留。
 2. 重启 ComfyUI。无需执行额外 `pip install`。
-3. 在添加节点菜单的“提示词生成器”分类中找到节点；画布右下角会出现“提示词生成器”管理面板入口。
+3. 在添加节点菜单的“提示词生成器”分类中找到节点；主节点 `Prompt Generator｜提示词生成器` 上内置了“打开提示词工作台”按钮入口（也可双击主节点或右键菜单直达各功能页）。
 
 Windows 开发者也可使用目录联接，避免复制后源码与安装副本不一致：
 
